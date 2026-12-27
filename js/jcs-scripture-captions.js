@@ -117,3 +117,25 @@
     current.after(navLink);
   }
 })();
+
+/* Scoped invitation. The map and reading controls keep their own state. */
+(() => {
+  'use strict';
+  function invite() {
+    const section = document.querySelector('.jcs-map-controls .jcs-map-heading');
+    if (!section || document.querySelector('.jcs-chronicle')) return;
+    const css = document.createElement('link');
+    css.rel = 'stylesheet';
+    css.href = './testimony/invite.css';
+    document.head.append(css);
+    const entry = document.createElement('template');
+    entry.innerHTML = `<a class="jcs-chronicle" href="./testimonials.html">
+<img width="1140" height="642" src="./testimony/invitation.webp" alt="An illuminated Gospel book in the Ethiopian highlands" decoding="async">
+<span class="jcs-chronicle-copy"><span class="jcs-chronicle-kicker">Testimonials &nbsp;·&nbsp; 50 short films</span>
+<span class="jcs-chronicle-title">Chronological Divinity <em>as Mapped by Mankind</em></span>
+<span class="jcs-chronicle-go"><span aria-hidden="true">▶</span> Explore the collection</span></span></a>`;
+    section.after(entry.content);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', invite, {once:true});
+  else invite();
+})();

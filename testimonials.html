@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; script-src 'self'; style-src 'self'; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#091214">
+<title>Testimonials · Chronological Divinity as Mapped by Mankind | JCS</title>
+<meta name="description" content="50 short historical films, with a map, transcripts and sources. Explore the Dead Sea Scrolls, the Ethiopian Bible, the Shroud of Turin and the making of the King James Bible.">
+<link rel="icon" href="./jcs-logo.png">
+<link rel="preload" href="./testimony/cover.webp" as="image">
+<link rel="preload" href="./testimony/400Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="./testimony/gallery.css">
+<script defer src="./testimony/films.js"></script>
+<script defer src="./testimony/gallery.js"></script>
+</head>
+<body>
+<a class="skip" href="#films">Skip to the films</a>
+<svg aria-hidden="true" width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol viewBox="0 0 24 24" id="play"><path fill="currentColor" stroke="none" d="M6 3.5q0-1 1-.5l14 8.2q1 .8 0 1.6L7 21q-1 .5-1-.5z"/></symbol>
+<symbol viewBox="0 0 24 24" id="earth"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c7 6 7 14 0 20-7-6-7-14 0-20Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="cross"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol viewBox="0 0 24 24" id="search"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol viewBox="0 0 24 24" id="forward"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="mark"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="6.4" stroke-dasharray=".3 1.9"/><path d="M12 0v24M0 10h24M12 5l1.3 4 3.8 1-3.8 1.3L12 19l-1.3-7.7L7 10l3.7-1Z"/></symbol>
+</svg>
+<header>
+<a class="brand" href="./" aria-label="JCS Home"><svg><use href="#mark"/></svg>JCS</a>
+<nav aria-label="JCS"><a href="./prayer.map.html">Prayer Map</a><a href="./JCS-Living-Testament.html">The Living Testament</a><a href="#method">About the series</a></nav>
+</header>
+<main>
+<section class="cover" aria-labelledby="headline">
+<img class="landscape" src="./testimony/cover.webp" alt="Illustration of an illuminated Ethiopian Gospel book overlooking the highlands in morning light" width="1672" height="941" fetchpriority="high">
+<div class="intro">
+<div class="small eyebrow"><span></span> Testimonials</div>
+<h1 id="headline">Chronological Divinity<br><em>as Mapped by Mankind</em></h1>
+<p>What can a scrap of silver, a page of parchment or a piece of linen tell us? Follow the people who wrote, carried and questioned what we have inherited.</p>
+<div class="actions"><button class="gold" id="begin"><svg><use href="#play"/></svg>Watch in order</button><button id="discover"><svg><use href="#earth"/></svg>Explore the map</button></div>
+<div class="runtime">50 short films <i></i> 16 min 40 sec <i></i> English captions</div>
+</div>
+</section>
+<section id="films" aria-labelledby="library">
+<div class="sectionLine">
+<div><div class="small timeline">c. 600 BCE <span></span> 2021 CE</div><h2 id="library">The collection</h2></div>
+<label class="searchBox"><svg><use href="#search"/></svg><input id="query" type="search" aria-label="Search films, places and sources" placeholder="Search films and places"></label>
+</div>
+<div class="tabs" aria-label="Filter films by subject" role="group">
+<button data-topic="all" aria-pressed="true">All films</button>
+<button data-topic="scrolls" aria-pressed="false">Dead Sea Scrolls &amp; origins</button>
+<button data-topic="ethiopia" aria-pressed="false">Ethiopian Bible</button>
+<button data-topic="print" aria-pressed="false">Road to the King James Bible</button>
+<button data-topic="turin" aria-pressed="false">Shroud of Turin</button>
+<button data-topic="archive" aria-pressed="false">With archive images</button>
+</div>
+<div id="summary" hidden><span id="matches" role="status"></span><button class="quiet" id="playFilter">Play selection</button><button id="clear" class="quiet">Reset</button></div>
+<div id="grid"><p class="message">Loading the collection…</p></div>
+<noscript>This gallery uses JavaScript. <a href="./testimony/scrolls-00.mp4">Watch the first film directly.</a></noscript>
+</section>
+<section id="method"><div class="small eyebrow"><span></span> About the series</div><h2>What the record can tell us</h2>
+<div class="columns">
+<p>Here, a testimonial begins with something someone left behind. A letter, a stitch, even a printing error can change how we read a story. These short films are original historical essays. Each includes a transcript and sources so you can weigh the evidence yourself.</p>
+<p>Dates refer to the event, manuscript, discovery or study in each film. Some ranges overlap. The pins use modern geography for orientation and sometimes mark a whole region. A manuscript’s age tells us when a copy was made. The events it describes have their own history.</p>
+<p>Seven films show public-domain images marked “Archive image” with their credits. All other scenes are AI illustrations, including imagined faces, settings and inscriptions. The English narration and four original instrumental themes were created with AI. Follow the sources to study the originals.</p>
+</div></section>
+</main>
+<footer><a href="./">JCS Home</a><a href="./prayer.map.html">Prayer Map</a><a href="./JCS-Living-Testament.html">The Living Testament</a><span>Maps made with Natural Earth · <a href="./testimony/OFL.txt">Typeface license</a></span></footer>
+<dialog id="cinema" aria-labelledby="filmTitle">
+<div class="strip"><span class="small" id="filmIndex"></span><button class="exit" aria-label="Close player"><svg><use href="#cross"/></svg></button></div>
+<div class="movieGrid">
+<div>
+<video id="video" playsinline controls preload="none" aria-label="Historical film" aria-describedby="words"></video>
+<div class="controls"><button class="prev"><svg class="back"><use href="#forward"/></svg>Previous</button><label><input type="checkbox" id="auto" checked>Auto-next</label><button class="next">Next <svg><use href="#forward"/></svg></button></div>
+<p id="status" role="status" hidden></p>
+<div class="transcript"><h3>Transcript</h3><p id="words"></p></div>
+</div>
+<aside class="notes">
+<div class="small" id="filmDate"></div><h2 id="filmTitle" aria-live="polite"></h2>
+<button class="quiet" id="pin"><svg><use href="#earth"/></svg><span></span></button>
+<p id="context"></p><h3>Examine the sources</h3><div id="links"></div>
+<p class="caption">Illustrated reconstruction · AI narration<br>Scenes are interpretive. Source records are linked above.</p>
+</aside></div>
+</dialog>
+<dialog id="atlas" aria-labelledby="atlasTitle">
+<div class="strip"><span class="small" id="atlasTitle">Geographic index</span><button class="exit" aria-label="Close map"><svg><use href="#cross"/></svg></button></div>
+<div class="mapGrid">
+<div><div class="canvasWrap"><canvas aria-label="Drag the globe or select an episode from the list to locate it."></canvas><div class="mapTools"><button id="near" aria-label="Zoom in">+</button><button id="far" aria-label="Zoom out">−</button><button id="world">Overview</button></div></div>
+<p class="caption" id="mapNote">Drag to explore or choose a film. Pins are approximate and some share a location. Modern coastlines from Natural Earth.</p></div>
+<div class="location"><label class="small" for="places">Find a film</label><select id="places"></select><div id="mapDate" class="small"></div><h2 id="mapTitle"></h2><p id="mapPlace"></p>
+<div class="mapActions"><button class="prev" aria-label="Previous location"><svg class="back"><use href="#forward"/></svg></button><button class="gold" id="mapWatch"><svg><use href="#play"/></svg>Watch film</button><button class="next" aria-label="Next location"><svg><use href="#forward"/></svg></button></div>
+</div>
+</div></dialog>
+</body>
+</html>
