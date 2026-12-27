@@ -85,3 +85,35 @@
   if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => document.dispatchEvent(new Event('jcs:caption-layout'))).observe(panel);
   settings();
 })();
+
+/* The Living Testament uses its own media clock. Keep film assets off the map
+   until the viewer follows a same-tab link, leaving the original player intact. */
+(() => {
+  'use strict';
+  const options = document.getElementById('jcs-map-focus-options');
+  const controls = options || document.querySelector('.map-shell .jcs-map-controls');
+  if (!controls || document.getElementById('jcs-living-testament')) return;
+  const page = './JCS-Living-Testament.html';
+  const link = document.createElement('a');
+  link.id = 'jcs-living-testament';
+  link.href = page;
+  link.setAttribute('aria-label', 'Watch The Living Testament, a 98-second film with a guided map tour');
+  link.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:42px;max-width:100%;padding:9px 14px;border:1px solid #f6d89c;border-radius:6px;background:linear-gradient(110deg,#f8dfac,#e8bf7e);color:#1e1914;font:650 .85rem/1.3 system-ui,sans-serif;text-decoration:none;box-sizing:border-box';
+  const play = document.createElement('span');
+  play.setAttribute('aria-hidden', 'true');
+  play.textContent = '▶';
+  const duration = document.createElement('span');
+  duration.style.cssText = 'font-size:.78rem;font-weight:500;padding-left:9px;border-left:1px solid #78552780';
+  duration.textContent = '1:38';
+  link.append(play, 'The Living Testament', duration);
+  controls.prepend(link);
+
+  const current = document.querySelector('#primaryNav a[aria-current="page"][href="./prayer.map.html"]');
+  if (current && !document.querySelector('#primaryNav a[href="./JCS-Living-Testament.html"]')) {
+    const navLink = document.createElement('a');
+    navLink.className = 'nav-btn';
+    navLink.href = page;
+    navLink.textContent = 'The Living Testament';
+    current.after(navLink);
+  }
+})();
