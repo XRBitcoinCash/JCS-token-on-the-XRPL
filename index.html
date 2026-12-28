@@ -28,23 +28,24 @@
 <link href="https://jesuschristsavestoken.com/.well-known/did.json" rel="describedby" title="JCS Web DID" type="application/json"/>
 <link href="https://jesuschristsavestoken.com/.well-known/xrp-ledger.toml" rel="describedby" title="JCS XRP Ledger metadata" type="text/plain"/>
 <link href="https://github.com/XRBitcoinCash/JCS-token-on-the-XRPL/blob/main/LICENSE" rel="license"/>
-<link href="https://jesuschristsavestoken.com/jcs-logo.png" rel="icon" type="image/png"/>
-<link href="https://jesuschristsavestoken.com/jcs-logo-180.png" rel="apple-touch-icon"/>
+
+
 <meta content="website" property="og:type"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="Jesus Christ Saves Token" property="og:site_name"/>
 <meta content="Jesus Christ Saves Token · Worship, Fellowship &amp; JCS" property="og:title"/>
 <meta content="A Christ-centered space for Scripture, sacred music, prayer and fellowship, with public XRP Ledger evidence and Xaman-authorized JCS trading, liquidity and NFT tools." property="og:description"/>
 <meta content="https://jesuschristsavestoken.com/" property="og:url"/>
-<meta content="https://jesuschristsavestoken.com/jcs-logo.png" property="og:image"/>
-<meta content="https://jesuschristsavestoken.com/jcs-logo.png" property="og:image:secure_url"/>
+<meta content="https://jesuschristsavestoken.com/jcs-logo-512.png" property="og:image"/>
+<meta content="https://jesuschristsavestoken.com/jcs-logo-512.png" property="og:image:secure_url"/>
 <meta content="image/png" property="og:image:type"/>
+<meta property="og:image:width" content="512"/><meta property="og:image:height" content="512"/>
 <meta content="Jesus Christ Saves Token emblem" property="og:image:alt"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="@JesusCS_token" name="twitter:site"/>
 <meta content="Jesus Christ Saves Token · Worship, Fellowship &amp; JCS" name="twitter:title"/>
 <meta content="A Christ-centered space for Scripture, sacred music, prayer and fellowship, with public XRP Ledger evidence and Xaman-authorized JCS trading, liquidity and NFT tools." name="twitter:description"/>
-<meta content="https://jesuschristsavestoken.com/jcs-logo.png" name="twitter:image"/>
+<meta content="https://jesuschristsavestoken.com/jcs-logo-512.png" name="twitter:image"/>
 <meta content="Jesus Christ Saves Token emblem" name="twitter:image:alt"/>
 <link crossorigin="" href="https://xaman.app" rel="preconnect"/>
 <link crossorigin="" href="https://archive.org" rel="preconnect"/>
@@ -63,7 +64,7 @@
         https://api.coingecko.com
         wss://xumm.app wss://*.xumm.app
         wss://xaman.app wss://*.xaman.app
-        wss://xrplcluster.com wss://s1.ripple.com wss://s2.ripple.com https://api.coinbase.com https://ipfs.io https://stream.mux.com https://*.mux.com https://xrbitcoincash-github-io.onrender.com;
+        wss://xrplcluster.com https://xrplcluster.com wss://s1.ripple.com wss://s2.ripple.com https://api.coinbase.com https://ipfs.io https://stream.mux.com https://*.mux.com https://xrbitcoincash-github-io.onrender.com;
       worker-src 'self' blob: ;
       frame-src 'self' https://xumm.app https://*.xumm.app https://oauth2.xumm.app https://xaman.app https://*.xaman.app https://www.youtube.com https://www.youtube-nocookie.com https://www.jesusfilm.org https://*.jesusfilm.org;
       object-src 'none' ;
@@ -4557,7 +4558,7 @@ html[data-theme="light"] .jcs-unified-header{
       "publisher": {
         "@id": "https://jesuschristsavestoken.com/#project"
       },
-      "image": "https://jesuschristsavestoken.com/jcs-logo.png",
+      "image": "https://jesuschristsavestoken.com/jcs-logo-512.png",
       "relatedLink": [
         "https://jesuschristsavestoken.com/verify.html",
         "https://jesuschristsavestoken.com/prayer.map.html",
@@ -4577,7 +4578,7 @@ html[data-theme="light"] .jcs-unified-header{
       "operatingSystem": "Web",
       "softwareVersion": "3.0.0",
       "isAccessibleForFree": true,
-      "image": "https://jesuschristsavestoken.com/jcs-logo.png",
+      "image": "https://jesuschristsavestoken.com/jcs-logo-512.png",
       "featureList": [
         "Xaman-authorized non-custodial JCS trustline and XRPL transactions",
         "JCS/XRP AMM and order-book market and limit-order workflow",
@@ -4606,7 +4607,7 @@ html[data-theme="light"] .jcs-unified-header{
       "name": "Jesus Christ Saves Token",
       "alternateName": "JCS",
       "url": "https://jesuschristsavestoken.com/",
-      "logo": "https://jesuschristsavestoken.com/jcs-logo.png",
+      "logo": "https://jesuschristsavestoken.com/jcs-logo-512.png",
       "identifier": "did:web:jesuschristsavestoken.com",
       "knowsAbout": [
         "Jesus Christ Saves Token (JCS)",
@@ -8881,14 +8882,28 @@ body::after{
 </style>
   <link rel="stylesheet" href="/css/jcs-exchange-ui.css?v=20260922-2">
 <link href="./testimony/invite.css" rel="stylesheet"/>
+<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 256x256">
+<link rel="icon" href="/jcs-logo-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/jcs-logo-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/jcs-logo-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/jcs-logo-180.png" sizes="180x180">
+<link rel="stylesheet" href="./sanctuary/shell.css"><link rel="stylesheet" href="./sanctuary/garden.css"><script defer src="./sanctuary/garden.js"></script>
+<script defer src="./sanctuary/shell.js"></script>
 </head>
-<body class="jcs-exchange-shell" id="top">
+<body data-sanctuary="index" class="jcs-exchange-shell" id="top">
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site-header jcs-home-header jcs-index-header" role="banner">
+<div class="sj-bar" hidden>
+<a class="sj-brand" href="#jcs-home" aria-label="Jesus Christ Saves Token home"><img width="48" height="48" src="./jcs-logo-180.png" alt=""><span>Jesus Christ Saves<small>JCS &nbsp; / &nbsp; XRPL</small></span></a>
+<nav aria-label="Quick links">
+<a href="#jcs-home">Home</a><a href="#audio">Music</a><a href="#fellowship">Garden</a><a href="#scripture">Scripture</a><a href="#sacred-film">Films</a><a href="./prayer.map.html">Prayer Map</a><a href="#trade">Exchange</a>
+</nav>
+<button type="button" id="sj-menu" aria-expanded="false" aria-controls="sj-tools"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5h18M1 10h18M1 15h18"/></svg>Menu</button></div>
+<header id="sj-tools" class="site-header jcs-home-header jcs-index-header" role="banner">
 <div class="jcs-index-header-shell">
 <div class="index-header-top">
 <a aria-label="Jesus Christ Saves Token home" class="index-brand" href="./">
-<img alt="" height="40" src="./jcs-logo.png" width="40"/>
+<img alt="" height="40" src="./jcs-logo-180.png" width="40"/>
 <span class="brand-copy">
 <span class="brand-title">Jesus Christ Saves Token</span>
 <span class="brand-subtitle">JCS · Faith · Fellowship · Native XRPL exchange</span>
@@ -8926,17 +8941,19 @@ body::after{
 </div>
 </div>
 <nav aria-label="Primary navigation" class="index-primary-nav" id="primaryNav">
-<a aria-current="page" class="nav-btn" href="./">Home</a>
+<a aria-current="page" class="nav-btn" href="#jcs-home">Home</a>
 <a class="nav-btn" href="#trade">Trade</a>
-<a class="nav-btn" href="#fellowship">Fellowship</a>
+<a class="nav-btn" href="#fellowship">Prayer Garden</a>
 <a class="nav-btn" href="#scripture">Scripture</a>
 <a class="nav-btn" href="#sacred-film">Sacred Film</a>
-<a class="nav-btn" href="#audio">Sacred Audio</a>
+<a class="nav-btn" href="#audio">Prayer Music Center</a>
 <a class="nav-btn sign-ledger-gold" href="./verify.html">Sign the Ledger</a>
 <a class="nav-btn" href="./prayer.map.html">Prayer Map</a>
 <a class="nav-btn" href="./testimonials.html">Testimonials</a>
 <a class="nav-btn" href="./metrics.html">Market Monitor</a>
 <a class="nav-btn" href="./connectwallet.html">Account Readiness</a>
+<a class="nav-btn" href="#community">Fellowship</a>
+<a class="nav-btn" href="#jcs-world-watch">World Watch</a><a class="nav-btn" href="#metrics">Ledger &amp; prices</a><a class="nav-btn" href="#faq">FAQ</a>
 <a class="nav-btn" href="./about-jcs.html">About &amp; Vision</a>
 </nav>
 </div>
@@ -8944,29 +8961,39 @@ body::after{
 <noscript>
 <p class="noscript-notice">JavaScript is disabled. The faith, project, policy and ecosystem information remains readable, but live XRP Ledger data, Xaman connection, trading, media controls and local fellowship tools require JavaScript. You can still open <a href="./verify.html">Sign the Ledger</a>, the <a href="./prayer.map.html">Prayer Map</a> or the read-only <a href="./metrics.html">Market Monitor</a>.</p>
 </noscript>
-<main class="container" id="main-content">
-<section aria-labelledby="jcs-title" class="card index-hero jcs-hero" id="jcs-home">
-<div class="hero-copy-column">
-<div class="hero-topline">
-<div class="hero-identity">
-<img alt="Jesus Christ Saves Token emblem" height="50" src="./jcs-logo.png" width="50"/>
-<div>
-<span class="eyebrow">Jesus Christ Saves · Faith, fellowship &amp; stewardship</span>
-<span class="hero-product-name">A place to pray, grow and care for one another.</span>
+<main class="container" id="main-content" tabindex="-1">
+<div id="sj-listening" hidden><a href="#audio">♫ &nbsp; Prayer Music Center</a><span></span><button type="button">Pause audio</button></div>
+<div id="sj-mode" hidden><p></p><button type="button">Return to full view</button></div>
+<nav id="sj-tools-nav" aria-label="Market and wallet"><a href="#metrics">Metrics</a><a href="#sj-wallet">Wallet</a><a href="#trade">Exchange</a><a href="#open-orders">Orders</a><a href="#integrity-desk">Evidence</a><a href="./metrics.html">Monitor ↗</a></nav>
+<section aria-labelledby="jcs-title" class="sj-welcome" id="jcs-home">
+<div class="sj-sunrise">
+<span class="sj-kicker">Jesus Christ Saves</span>
+<h1 id="jcs-title">Rooted in Christ.<br><em>Connected in faith.</em></h1>
+<div class="sj-row"><a class="sj-gold" href="#audio"><svg width="18" height="18" viewBox="0 0 22 22" aria-hidden="true" fill="currentColor"><path d="M5 3v16l14-8z"/></svg>Prayer Music Center</a><a href="#fellowship">Grow your garden</a></div>
+<p id="faithFinanceBoundary">Prayer is open to everyone. No wallet or token required.</p>
+<div role="status" class="sj-sr" id="mediaExperiencePill">You choose when music, readings and films begin.</div>
+</div></section>
+<div id="sj-pulse" aria-label="JCS market and public XRP Ledger">
+<a href="#metrics"><span>JCS price reference</span><strong id="sj-price">Checking…</strong></a>
+<a href="#metrics"><span>Pool price</span><strong id="sj-pool">Checking…</strong></a>
+<a href="#metrics"><span>XRP Ledger</span><strong id="sj-ledger">Checking…</strong></a>
+<div><button type="button" id="jcsMarketRetry">Refresh ledger</button><a href="#metrics">View metrics ↗</a></div>
 </div>
-</div>
-</div>
-<h1 id="jcs-title">Rooted in Christ.<br/><span>Connected in faith.</span></h1>
-<p class="hero-lead">Make room for Scripture, sacred music and a daily act of kindness. Explore JCS and its public XRP Ledger tools with clarity, at your own pace.</p>
-<div class="hero-actions"><a class="hero-action primary" href="#scripture">Enter the sanctuary <span aria-hidden="true">↗</span></a><a class="hero-action" href="#fellowship">Join the fellowship</a></div>
-<p class="hero-invitation">“For where two or three are gathered together in my name, there am I in the midst of them.” <span>Matthew 18:20 · KJV</span></p>
-<p class="mode-boundary" id="faithFinanceBoundary">Prayer and fellowship are open to everyone. Owning or trading JCS is never required.</p>
-<div aria-live="polite" class="media-entry-notice" id="mediaExperiencePill" role="status">You choose when music, readings and films begin.</div>
-</div>
-<aside aria-label="Current JCS market and identity dashboard" class="hero-dashboard">
+<nav id="home-products-title" class="sj-tiles" aria-label="Sanctuary">
+<a href="#scripture"><img src="./sanctuary/scripture.webp" alt=""><span>Daily Scripture</span></a>
+<a href="#sacred-film"><img src="./sanctuary/film.webp" alt=""><span>Film Room</span></a>
+<a href="./prayer.map.html"><img src="./sanctuary/map.webp" alt=""><span>Prayer Map</span></a>
+<a href="#community"><img src="./sanctuary/fellowship.webp" alt=""><span>Fellowship</span></a>
+</nav>
+<a class="jcs-chronicle" href="./testimonials.html">
+<img width="1140" height="642" src="./testimony/invitation.webp" alt="An illuminated Gospel book in the Ethiopian highlands" decoding="async">
+<span class="jcs-chronicle-copy"><span class="jcs-chronicle-kicker">Testimonials &nbsp;·&nbsp; 50 short films</span>
+<span class="jcs-chronicle-title">Chronological Divinity <em>as Mapped by Mankind</em></span>
+<span class="jcs-chronicle-go"><span aria-hidden="true">▶</span> Explore the collection</span></span></a>
+<aside id="sj-dashboard" aria-label="Current JCS market and identity dashboard" class="hero-dashboard">
 <div class="dashboard-head">
 <div class="dashboard-asset">
-<img alt="" height="48" src="./jcs-logo.png" width="48"/>
+<img alt="" height="48" src="./jcs-logo-180.png" width="48"/>
 <div>
 <strong>Jesus Christ Saves Token</strong>
 <span>JCS / XRP · native XRPL liquidity</span>
@@ -8978,7 +9005,7 @@ body::after{
 <span>JCS price reference</span>
 <strong id="homeMarketPrice">Loading validated market evidence…</strong>
 </div>
-<div class="dashboard-chart comparison-chart" id="jcsComparisonChart"><p>Waiting for real JCS, XRP and RLUSD market observations…</p></div><div aria-label="Chart series" class="chart-legend"><span class="chart-series jcs">JCS / USD</span><span class="chart-series xrp">XRP / USD</span><span class="chart-series rlusd">RLUSD / USD</span></div><p aria-live="polite" class="chart-status" id="jcsChartStatus">Validated JCS, XRP and RLUSD observations move this window in real time.</p><button class="chart-reset" id="jcsChartReset" type="button">Reset session chart</button>
+<div class="dashboard-chart comparison-chart" id="jcsComparisonChart"><p>Waiting for real JCS, XRP and RLUSD market observations…</p></div><div aria-label="Chart series" class="chart-legend"><span class="chart-series jcs">JCS / USD</span><span class="chart-series xrp">XRP / USD</span><span class="chart-series rlusd">RLUSD / USD</span></div><p aria-live="polite" class="chart-status" id="jcsChartStatus">Validated JCS, XRP and RLUSD observations move this window in real time.</p><button class="chart-reset" id="jcsChartReset" type="button">Reset session chart</button><button class="chart-reset" type="button" id="sj-refresh">Refresh ledger</button>
 <div class="dashboard-metrics">
 <div class="dashboard-metric"><span>Pool price</span><strong id="homeAmmState">—</strong></div>
 <div class="dashboard-metric"><span>Validated ledger</span><strong id="homeLedgerState">—</strong></div>
@@ -8990,13 +9017,6 @@ body::after{
 <button class="dashboard-copy" id="copyIssuerBtn" type="button">Copy issuer</button>
 </div>
 </aside>
-</section>
-<a class="jcs-chronicle" href="./testimonials.html">
-<img width="1140" height="642" src="./testimony/invitation.webp" alt="An illuminated Gospel book in the Ethiopian highlands" decoding="async">
-<span class="jcs-chronicle-copy"><span class="jcs-chronicle-kicker">Testimonials &nbsp;·&nbsp; 50 short films</span>
-<span class="jcs-chronicle-title">Chronological Divinity <em>as Mapped by Mankind</em></span>
-<span class="jcs-chronicle-go"><span aria-hidden="true">▶</span> Explore the collection</span></span></a>
-<nav aria-labelledby="home-products-title" class="home-product-showcase sanctuary-paths"><div class="path-heading"><span class="eyebrow">A rhythm for the day</span><h2 id="home-products-title">Pause. Connect. Put faith into practice.</h2></div><div class="sanctuary-path-grid"><a class="sanctuary-path" href="#scripture"><span class="path-number">01 / WORSHIP</span><svg aria-hidden="true" viewbox="0 0 64 64"><path d="M32 8v48M18 24h28M11 54h42"></path><circle cx="32" cy="24" r="20"></circle></svg><h3>Be still.</h3><p>Scripture, sacred film and music for a quiet moment.</p><span class="path-link">Enter worship <span aria-hidden="true">↗</span></span></a><a class="sanctuary-path" href="#fellowship"><span class="path-number">02 / FELLOWSHIP</span><svg aria-hidden="true" viewbox="0 0 64 64"><path d="M32 53C17 44 7 35 9 24c2-14 20-17 23-3 4-14 21-11 23 3 2 11-8 20-23 29Z"></path><path d="M22 33h20M32 25v17"></path></svg><h3>Grow together.</h3><p>A private prayer journal and small acts of daily care.</p><span class="path-link">Enter fellowship <span aria-hidden="true">↗</span></span></a><a class="sanctuary-path stewardship-path" href="#trade"><span class="path-number">03 / STEWARDSHIP · JCS</span><svg aria-hidden="true" viewbox="0 0 64 64"><path d="M10 23h44l-9-9M54 41H10l9 9M32 9v7M32 48v7"></path><path d="M26 30h12M32 24v18"></path></svg><h3>Jesus.</h3><p>Trade, manage liquidity and explore wallet-held NFTs with care.</p><span class="path-link">Open exchange <span aria-hidden="true">↗</span></span></a></div><div class="path-secondary"><a href="./verify.html">Sign the Ledger ↗</a><a href="./prayer.map.html">Prayer map ↗</a><a href="./connectwallet.html">Wallet readiness ↗</a><a href="./metrics.html">Market monitor ↗</a></div></nav>
 <section aria-labelledby="integrity-title" class="card integrity-desk" id="integrity-desk"><details><summary>Ledger evidence &amp; transaction records</summary>
 <div class="integrity-head">
 <div>
@@ -9047,43 +9067,36 @@ body::after{
 </div>
 <p aria-live="polite" id="intentPassportStatus" role="status">The intent passport is local evidence only. It never creates, signs or submits an XRPL transaction.</p>
 </details></section>
-<section aria-label="Rotating Scripture and ancient Christian readings" class="faith-stream-grid" id="scripture">
+<section aria-label="Daily Scripture" class="faith-stream-grid" id="scripture">
+<div class="sj-banner sj-word"><span class="sj-kicker">World English Bible</span><h2>Daily Scripture</h2><p id="reflectionPrompt">A moment to reflect</p></div>
 <article class="card scripture-stage">
 <div class="scripture-kicker" id="scriptureKicker">Loading public-domain reading…</div>
 <blockquote id="scriptureText">Loading…</blockquote>
 <div id="scriptureSource">A new selection appears every 60 seconds.</div>
-<div aria-label="Scripture stream controls" class="scripture-actions">
+<a class="sj-link" id="scriptureContext" target="_blank" rel="noopener noreferrer">Read the chapter ↗</a><div aria-label="Scripture stream controls" class="scripture-actions">
 <button aria-pressed="false" class="btn small" id="scripturePauseToggle" type="button">Pause rotation</button>
 <button class="btn small" id="scriptureNextBtn" type="button">Next reading</button>
 <button class="btn small" id="scriptureCopyBtn" type="button">Copy reading</button>
 </div></article>
 <article class="card words-jesus-card">
-<div class="scripture-kicker">Words of Jesus · King James Version</div>
+<div class="scripture-kicker">Words of Jesus · World English Bible</div>
 <blockquote id="jesusWords">Loading…</blockquote>
 <div id="jesusWordsSource">A synchronized selection changes every 60 seconds.</div>
-<p class="hint">
-      The reading library combines Proverbs from the KJV with public-domain
-      R. H. Charles translations of 1 Enoch and Jubilees, a work preserved in
-      the Ethiopian tradition. Canon status differs among Christian traditions.
-    </p>
+<a class="sj-link" id="jesusWordsContext" target="_blank" rel="noopener noreferrer">Read the chapter ↗</a>
 <div class="scripture-actions">
-<button class="btn small" id="jesusWordsCopyBtn" type="button">Copy the current words of Jesus</button>
+<button class="btn small" id="jesusWordsCopyBtn" type="button">Copy words of Jesus</button><a class="btn small" id="reflectJournalLink" href="#privatePrayerJournal">Open journal</a>
 </div></article>
 </section>
 <section aria-labelledby="sacred-film-title" class="card sacred-film-section" id="sacred-film">
-<div class="section-heading"><div>
-<span class="eyebrow">A moment of contemplation</span>
-<h2 id="sacred-film-title">Meet Jesus through the full story.</h2>
-<p>Watch the complete 128-minute <em>JESUS</em> film in this page. Press play once to begin the official Gospel of Luke film with sound.</p>
-</div></div>
+<div class="sj-banner sj-film"><span class="sj-kicker">JCS Cinema</span><h2 id="sacred-film-title">Film Room</h2><div class="sj-row"><a class="sj-gold" href="./testimonials.html">50 short films ↗</a><a href="./JCS-Living-Testament.html">The Living Testament ↗</a></div></div>
 <div class="film-watch-grid primary-film-grid">
 <article class="film-watch-card jesus-film-card">
 <span class="film-kicker">Primary watch · Gospel of Luke</span>
 <h3>JESUS</h3>
 <p>128 minutes, presented in the official Jesus Film Project stream.</p>
 <div class="jcs-film-embed" id="jesusFilmPlayer">
-<div class="jcs-film-embed-poster"><img src="./jcs-logo.png" alt="" width="48" height="48"><span>Official full film · 128 minutes</span></div>
-<video aria-describedby="jesusFilmPlayerStatus" class="jcs-film-video" controls="" playsinline="" preload="metadata" poster="https://image.mux.com/Dl8dRUL01MKAdzv7XtfvvUj1jVYq029z2TS9TGeH8Xj00o/thumbnail.webp?time=2&amp;width=1280" id="jesusFilmVideo">
+<div class="jcs-film-embed-poster"><img src="./jcs-logo-180.png" alt="" width="48" height="48"><span>Official full film · 128 minutes</span></div>
+<video aria-describedby="jesusFilmPlayerStatus" class="jcs-film-video" controls="" playsinline="" preload="none" poster="https://image.mux.com/Dl8dRUL01MKAdzv7XtfvvUj1jVYq029z2TS9TGeH8Xj00o/thumbnail.webp?time=2&amp;width=1280" id="jesusFilmVideo">
 <source src="https://stream.mux.com/Dl8dRUL01MKAdzv7XtfvvUj1jVYq029z2TS9TGeH8Xj00o/medium.mp4" type="video/mp4"/>
 <source src="https://stream.mux.com/Dl8dRUL01MKAdzv7XtfvvUj1jVYq029z2TS9TGeH8Xj00o.m3u8?redundant_streams=true" type="application/x-mpegURL"/>
 Your browser does not support the in-page JESUS film player. Use the official source link below.
@@ -9099,66 +9112,40 @@ Your browser does not support the in-page JESUS film player. Use the official so
 <p id="passionLicense">Heritage companion: <a href="https://commons.wikimedia.org/wiki/File:Vie_et_Passion_du_Christ_(1903).webm" rel="noopener noreferrer" target="_blank">Wikimedia Commons · <em>Vie et Passion du Christ</em> (1903)</a>, marked public domain.</p>
 </details>
 </section>
-<section aria-labelledby="audio-title" class="card audio-sanctuary" id="audio">
-<div class="audio-intro">
-<div>
-<span class="jcs-eyebrow">Settle into the sacred</span>
-<h2 id="audio-title">A little space to listen.</h2>
-<p>Press one button to start music, spoken Scripture and the public-domain film together. Press it again to pause every channel.</p>
-</div>
-<div class="audio-master-actions">
-<button aria-pressed="false" class="btn primary-faith unified-media-toggle" id="audioStartAll" type="button" aria-label="Play all listening channels">Play</button>
-</div>
-</div>
-<div class="audio-grid sacred-media-grid">
-<article class="audio-channel listening-card">
-<span aria-hidden="true" class="listening-symbol">♫</span><h3>Sacred music</h3>
-<p>Chant, hymns and archival sacred recordings.</p>
-<audio id="musicAudio" playsinline="" preload="metadata"></audio>
-<span class="listen-disc" aria-hidden="true">Listen</span>
-<div class="audio-controls listening-footer">
-<label for="musicVolume">Volume</label>
-<input id="musicVolume" max="1" min="0" step="0.01" type="range" value="0.35"/>
-</div>
-<div class="now-playing" id="musicNow">Ready when you are.</div>
-</article>
-<article class="audio-channel listening-card">
-<span aria-hidden="true" class="listening-symbol">✝</span><h3>Spoken Scripture</h3>
-<p>Psalms and readings from the public-domain library.</p>
-<audio id="readingAudio" playsinline="" preload="metadata"></audio>
-<span class="listen-disc" aria-hidden="true">Listen</span>
-<div class="audio-controls listening-footer">
-<label for="readingVolume">Volume</label>
-<input id="readingVolume" max="1" min="0" step="0.01" type="range" value="0.8"/>
-</div>
-<div class="now-playing" id="readingNow">Ready when you are.</div>
-</article>
-<article class="audio-channel listening-card film-audio-channel">
-<span aria-hidden="true" class="listening-symbol">✝</span><h3>The Passion of the Christ · 1903</h3>
-<p>Public-domain silent film, playing in this card as the listening companion.</p>
-<div class="jcs-inline-film">
-<video aria-describedby="passionLicense" id="passionVideo" playsinline="" poster="./jcs-logo.png" preload="metadata" tabindex="0" webkit-playsinline="">
+<section aria-labelledby="audio-title" id="audio">
+<div class="sj-banner sj-music"><span class="sj-kicker">Instrumentals &amp; Psalms</span><h2 id="audio-title">Prayer Music Center</h2>
+<div class="sj-row"><button type="button" class="sj-gold" aria-pressed="false" id="audioStartAll" aria-label="Play all listening channels">Play</button><button type="button" id="audioResetMix">Restore mix</button><a href="#fellowship">Prayer Garden →</a></div>
+<p id="audioStatus" role="status">Play music, Scripture and silent film together, or listen to each part below.</p></div>
+<div class="sj-mixer"><article class="sj-channel">
+<div class="sj-line"><label for="musicPick">Music</label><output id="musicLevel" for="musicVolume">85%</output></div>
+<audio id="musicAudio" playsinline preload="none"></audio>
+<select id="musicPick"></select>
+<div class="sj-line"><input aria-label="Music volume" type="range" min="0" max="1" step="0.01" value="0.85" id="musicVolume"><button type="button" id="musicMute">Mute</button></div>
+<div class="sj-row"><button type="button" id="musicStart">Listen</button><button type="button" id="musicStop">Pause</button><button type="button" id="musicNext">Next</button></div>
+<div class="sj-note" id="musicNow" role="status"></div></article><article class="sj-channel">
+<div class="sj-line"><label for="readingPick">Spoken Scripture</label><output id="readingLevel" for="readingVolume">35%</output></div>
+<audio id="readingAudio" playsinline preload="none"></audio>
+<select id="readingPick"></select>
+<div class="sj-line"><input aria-label="Spoken Scripture volume" type="range" min="0" max="1" step="0.01" value="0.35" id="readingVolume"><button type="button" id="readingMute">Mute</button></div>
+<div class="sj-row"><button type="button" id="readingStart">Listen</button><button type="button" id="readingStop">Pause</button><button type="button" id="readingNext">Next</button></div>
+<div class="sj-note" id="readingNow" role="status"></div></article>
+<article class="sj-channel sj-heritage"><h3>Silent film <small>1903</small></h3><video aria-describedby="passionLicense" id="passionVideo" playsinline="" poster="./sanctuary/film.webp" preload="none" tabindex="0" webkit-playsinline="">
 <source src="https://upload.wikimedia.org/wikipedia/commons/transcoded/5/53/Vie_et_Passion_du_Christ_%281903%29.webm/Vie_et_Passion_du_Christ_%281903%29.webm.360p.webm" type="video/webm"/>
 <source src="https://upload.wikimedia.org/wikipedia/commons/transcoded/5/53/Vie_et_Passion_du_Christ_%281903%29.webm/Vie_et_Passion_du_Christ_%281903%29.webm.144p.mjpeg.mov" type="video/quicktime"/>
 <source src="https://upload.wikimedia.org/wikipedia/commons/5/53/Vie_et_Passion_du_Christ_%281903%29.webm" type="video/webm"/>
 <source src="https://upload.wikimedia.org/wikipedia/commons/6/6c/La_vie_et_la_passion_de_Jesus_Christ_%281903%29.ogv" type="video/ogg"/>
 Your browser does not support the public-domain film stream.
 </video>
-</div>
-<span class="listen-disc film-disc" aria-hidden="true">Film</span>
-<div class="audio-controls listening-footer film-controls">
-<span class="film-channel-label">Public-domain companion</span>
-</div>
-<div class="now-playing" id="filmNow">Ready when you are.</div>
-</article>
-</div>
-<p aria-live="polite" class="audio-policy" id="audioStatus">Press Play to start every listening channel together. Press Pause to stop them all; channels pause when you leave the page.</p>
+<div class="sj-row"><button id="filmStart" type="button">Watch</button><button id="filmStop" disabled type="button">Pause film</button></div>
+<div class="sj-note" id="filmNow">The Life and Passion of Jesus Christ</div></article></div>
+<div class="sj-verse"><div id="sj-reading-title" class="sj-kicker">Psalm 23 · KJV</div><p id="sj-verse"></p><details><summary>Read the full psalm</summary><div id="sj-transcript"></div></details></div>
+<details class="sj-info"><summary>About the recordings</summary><p>First Light and Still Waters are original instrumental pieces created for JCS with AI. The spoken Psalms 23 and 121 are synthetic readings of the King James Version. Other selections play from Internet Archive, including LibriVox readings. The film is a silent companion. <a href="#passionLicense">Film credits</a></p></details>
 </section>
-<section aria-label="Jesus Christ Saves Token wallet connection" class="jcs-module-section">
+<section id="sj-wallet" aria-label="Jesus Christ Saves Token wallet connection" class="jcs-module-section">
 <article class="card wallet-card jcs-wallet-card">
 <div class="wallet-card-head">
 <div class="wallet-card-heading">
-<img alt="Jesus Christ Saves Token logo" height="46" src="https://jesuschristsavestoken.com/jcs-logo.png" width="46"/>
+<img alt="Jesus Christ Saves Token logo" height="46" src="./jcs-logo-180.png" width="46"/>
 <div>
 <h2>Prepare Xaman for JCS trading</h2>
 <p>Connect once, confirm the exact JCS trustline, then review every transaction inside Xaman.</p>
@@ -9220,7 +9207,7 @@ Your browser does not support the public-domain film stream.
 <article aria-label="Buy or sell Jesus Christ Saves Token through Xaman" class="card trade-card jcs-trade-terminal buy" id="trade">
 <div class="trade-terminal-head">
 <div class="trade-pair-heading">
-<span class="jcs-pair-logos" aria-hidden="true"><img class="jcs-token-logo" src="jcs-logo.png" alt="" aria-hidden="true" width="38" height="38"><img class="jcs-token-logo" src="assets/tokens/xrp.svg" alt="" aria-hidden="true" width="38" height="38"></span>
+<span class="jcs-pair-logos" aria-hidden="true"><img class="jcs-token-logo" src="./jcs-logo-180.png" alt="" aria-hidden="true" width="38" height="38"><img class="jcs-token-logo" src="assets/tokens/xrp.svg" alt="" aria-hidden="true" width="38" height="38"></span>
 <div>
 <h2 class="trade-pair-code">JCS / XRP</h2>
 <p>Live XRP Ledger pricing with wallet-side review and signing through the working JCS Xaman endpoint.</p>
@@ -9254,7 +9241,7 @@ Your browser does not support the public-domain film stream.
 <strong id="tradeXrpBalance">—</strong>
 </div>
 <div class="trade-stat">
-<span><img class="jcs-token-logo" src="jcs-logo.png" alt="" aria-hidden="true" width="20" height="20">JCS balance</span>
+<span><img class="jcs-token-logo" src="./jcs-logo-180.png" alt="" aria-hidden="true" width="20" height="20">JCS balance</span>
 <strong id="tradeJcsBalance">—</strong>
 </div>
 <div class="trade-stat">
@@ -9268,7 +9255,7 @@ Your browser does not support the public-domain film stream.
 <span hidden="" id="sellPercentageLabel">Percentage of JCS balance</span>
 </div>
 <div class="trade-amount-control">
-<img alt="" aria-hidden="true" height="34" src="https://jesuschristsavestoken.com/jcs-logo.png" width="34"/>
+<img alt="" aria-hidden="true" height="34" src="./jcs-logo-180.png" width="34"/>
 <input autocomplete="off" id="amount" inputmode="decimal" min="0" placeholder="0" step="0.000001" type="number"/>
 <span class="trade-asset-code">Jesus Christ Saves Token</span>
 </div>
@@ -9372,20 +9359,13 @@ Your browser does not support the public-domain film stream.
 </article></details>
 <section aria-labelledby="fellowship-title" class="jcs-content-section fellowship-section" id="fellowship">
 <span aria-hidden="true" class="anchor-target" id="prayer"></span>
-<div class="section-heading fellowship-heading">
-<div>
-<span class="eyebrow">Rooted in prayer · expressed in kindness</span>
-<h2 id="fellowship-title">Fellowship, one day at a time.</h2>
-<p>A quiet place to reflect, pray and put care into practice. Your journal and daily actions stay in this browser.</p>
-</div>
-<span class="section-badge">Your daily rhythm</span>
-</div>
+<div class="sj-line sj-garden-title"><h2 id="fellowship-title">Prayer Garden</h2><a class="sj-link" href="#community">Fellowship ↗</a></div>
 <div class="fellowship-layout">
 <article class="card fellowship-composer">
 <div class="composer-head">
 <div>
 <h3>Private prayer journal</h3>
-<p>Write privately first. Nothing in this box is uploaded or placed on XRPL by this page.</p>
+<p>Saved on this browser only. This page never uploads your note.</p>
 </div>
 <span class="privacy-chip">This browser only</span>
 </div>
@@ -9407,8 +9387,8 @@ Your browser does not support the public-domain film stream.
 <article class="card practice-card">
 <div class="practice-head">
 <div>
-<h3>Daily fellowship practice</h3>
-<p>Mark meaningful actions on this device. There is no public score or spiritual ranking.</p>
+<h3>Today’s lily</h3>
+<p>Mark a moment below and watch the lily grow.</p>
 </div>
 <strong id="practiceProgress">0 / 4</strong>
 </div>
@@ -9420,9 +9400,11 @@ Your browser does not support the public-domain film stream.
 <button aria-pressed="false" class="practice-toggle" data-practice="mercy" type="button">Act of mercy</button>
 </div>
 <button class="btn small" id="resetPracticeBtn" type="button">Reset today on this device</button>
-<p class="practice-note">The garden is symbolic. It does not measure faith, holiness or salvation.</p>
+<p class="practice-note">Your choices stay on this device. The lily is a symbol, never a measure of faith.</p>
 </article>
 </div>
+</section>
+<section id="community" aria-label="Fellowship"><div class="sj-banner sj-pray"><span class="sj-kicker">Prayer &amp; service</span><h2>Fellowship</h2><div class="sj-row"><a href="#fellowship">Prayer Garden</a><a href="#jcs-world-watch">World Watch ↗</a></div></div>
 <div class="community-action-grid">
 <a class="community-action-card" href="./verify.html">
 <span>Public on-ledger participation</span>
@@ -9608,8 +9590,10 @@ Your browser does not support the public-domain film stream.
 </div>
 </div>
 </details></article>
-</section><aside aria-label="About JCS and transaction information" class="jcs-fineprint"><img alt="" height="120" loading="lazy" src="./jcs-logo.png" width="120"/><div><p><strong>Jesus Christ Saves Token.</strong> JCS is a digital expression of Christian faith with public XRP Ledger tools for stewardship. Prayer, Scripture and fellowship are available to everyone; JCS does not replace church, pastoral care or faith.</p><p>This page does not hold your funds or private keys. Review each transaction in your own Xaman wallet. It provides no brokerage service, financial advice or guarantee of value; market prices can change, and transactions are final once validated.</p><a href="./about-jcs.html">About &amp; vision</a> · <a href="./security.html">Security</a> · <a href="./terms.html">Terms</a> · <a href="./ai.json">Machine-readable project information</a></div></aside></main>
+</section><aside aria-label="About JCS and transaction information" class="jcs-fineprint"><img alt="" height="120" loading="lazy" src="./jcs-logo-180.png" width="120"/><div><p><strong>Jesus Christ Saves Token.</strong> JCS is a digital expression of Christian faith with public XRP Ledger tools for stewardship. Prayer, Scripture and fellowship are available to everyone; JCS does not replace church, pastoral care or faith.</p><p>This page does not hold your funds or private keys. Review each transaction in your own Xaman wallet. It provides no brokerage service, financial advice or guarantee of value; market prices can change, and transactions are final once validated.</p><a href="./about-jcs.html">About &amp; vision</a> · <a href="./security.html">Security</a> · <a href="./terms.html">Terms</a> · <a href="./ai.json">Machine-readable project information</a></div></aside></main>
 <footer class="site-footer">
+<div class="sj-bottom"><a href="#jcs-home">JCS</a><a href="./about-jcs.html">About</a><a href="#faq">FAQ</a><a href="./security.html">Security</a><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="./verify.html">Sign the Ledger</a><a href="#trade">Exchange</a></div>
+<details class="sj-info"><summary>Project details &amp; resources</summary>
 <div class="footer-shell">
 <div>
 <h2>Jesus Christ Saves Token</h2>
@@ -9660,7 +9644,7 @@ Your browser does not support the public-domain film stream.
 </div>
 </nav>
 </div>
-</footer>
+</details></footer>
 <script id="app-config" type="application/json">{
   "xrplWs": "wss://xrplcluster.com",
   "xummApiKey": "5b8499a9-ae28-4050-ac09-45efa948eced",
@@ -10043,7 +10027,7 @@ try {
   const INTERVAL = 60000;
   const MAX_AGE = 180000;
   const series = [];
-  let latest = null, usd = null, usdTask = null, usdAttempt = 0, supplyAt = 0, supply = null, supplyBusy = false;
+  let latest = null, usd = null, usdTask = null, usdAttempt = 0, supply = null;
   const number = v => Number.isFinite(Number(v)) && Number(v) > 0;
   const fmt = (v, digits = 8) => Number(v).toLocaleString(undefined, { maximumSignificantDigits: digits });
   const stamp = t => new Date(t).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
@@ -10055,81 +10039,75 @@ try {
     return n;
   };
   function recentUsd() {
-    return usd && number(usd.xrp) && number(usd.rlusd) && Date.now()-usd.observedAt < MAX_AGE &&
+    return usd && number(usd.xrp) && Date.now()-usd.observedAt < MAX_AGE &&
       Date.now()-usd.providerAt < MAX_AGE && Date.now()-usd.providerAt > -60000;
   }
   async function prices() {
     if (usdTask) return usdTask;
-    if (Date.now()-usdAttempt < INTERVAL) return usd;
+    if (Date.now()-usdAttempt < 55000 && recentUsd()) return usd;
     usdAttempt = Date.now();
     usdTask = (async () => {
-      const controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 10000);
+      const controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 6000);
+      let partial = null;
       try {
         const response = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=ripple-usd,ripple&vs_currencies=usd&include_last_updated_at=true', {credentials:'omit', signal:controller.signal});
         if (!response.ok) throw new Error('Reference prices unavailable');
         const data = await response.json();
-        if (!number(data.ripple?.usd) || !number(data['ripple-usd']?.usd) || !number(data.ripple?.last_updated_at) || !number(data['ripple-usd']?.last_updated_at)) throw new Error('Incomplete reference prices');
-        const providerAt = Math.min(data.ripple.last_updated_at, data['ripple-usd'].last_updated_at)*1000;
-        if (Date.now()-providerAt >= MAX_AGE || providerAt-Date.now() > 60000) throw new Error('Reference prices are stale');
-        usd = {xrp:Number(data.ripple.usd), rlusd:Number(data['ripple-usd'].usd), observedAt:Date.now(), providerAt, provider:'CoinGecko'};
-      } catch {
-        // Public spot-price fallback; preserve provenance rather than mixing providers.
-        try {
-          const fallbackController = new AbortController();
-          const fallbackTimeout = setTimeout(() => fallbackController.abort(), 10000);
-          try {
-            const values = await Promise.all(['XRP','RLUSD'].map(async asset => {
-              const r = await fetch(`https://api.coinbase.com/v2/prices/${asset}-USD/spot`, {credentials:'omit', signal:fallbackController.signal});
-              if (!r.ok) throw new Error('Reference unavailable');
-              const body = await r.json();
-              if (body.data?.currency !== 'USD' || !number(body.data?.amount)) throw new Error('Invalid reference');
-              return Number(body.data.amount);
-            }));
-            usd = {xrp:values[0], rlusd:values[1], observedAt:Date.now(), providerAt:Date.now(), provider:'Coinbase spot (observed)'};
-          } finally { clearTimeout(fallbackTimeout); }
-        } catch { /* Native XRPL evidence remains available without a USD reference. */ }
-      }
-      finally { clearTimeout(timeout); usdTask = null; }
+        const fresh = p => number(p?.usd) && number(p.last_updated_at) &&
+          Date.now()-p.last_updated_at*1000 < MAX_AGE && p.last_updated_at*1000-Date.now() < 60000;
+        if (!fresh(data.ripple)) throw new Error('Missing XRP reference');
+        const value = { xrp:Number(data.ripple.usd), observedAt:Date.now(), providerAt:data.ripple.last_updated_at*1000, provider:'CoinGecko' };
+        if (fresh(data['ripple-usd'])) {
+          usd = {...value, rlusd:Number(data['ripple-usd'].usd), providerAt:Math.min(value.providerAt,data['ripple-usd'].last_updated_at*1000)};
+          return usd;
+        }
+        partial = value;
+      } catch { /* Try public spot data. */ }
+      finally { clearTimeout(timeout); }
+      // Preserve a valid XRP reference when RLUSD is absent. Never substitute a peg.
+      const fallback = new AbortController(), stop = setTimeout(() => fallback.abort(), 6000);
+      try {
+        const [xrp,rlusd] = await Promise.allSettled(['XRP','RLUSD'].map(async asset => {
+          const r = await fetch('https://api.coinbase.com/v2/prices/'+asset+'-USD/spot', {credentials:'omit', signal:fallback.signal});
+          if (!r.ok) throw new Error('Reference unavailable');
+          const body = await r.json();
+          if (body.data?.currency !== 'USD' || (body.data.base && body.data.base !== asset) ||
+              !number(body.data?.amount)) throw new Error('Invalid reference');
+          return Number(body.data.amount);
+        }));
+        if (number(xrp.value) && (number(rlusd.value) || !partial)) {
+          usd = { xrp:xrp.value, rlusd:rlusd.value, observedAt:Date.now(), providerAt:Date.now(), provider:'Coinbase spot (observed)' };
+        } else usd = partial;
+      } finally { clearTimeout(stop); }
       return usd;
-    })();
+    })().finally(() => { usdTask = null; });
     return usdTask;
-  }
-  async function readSupply() {
-    if (supplyBusy || Date.now()-supplyAt < INTERVAL || !window.__jcsXrplRequest) return;
-    supplyBusy = true; supplyAt = Date.now();
-    try {
-      const config = JSON.parse($('app-config').textContent).asset;
-      const r = await window.__jcsXrplRequest({method:'gateway_balances', params:[{account:config.issuer, strict:true, ledger_index:'validated'}]});
-      if (r?.result?.validated !== true) throw new Error('Supply read not validated');
-      const raw = r?.result?.obligations?.[config.currencyHex];
-      if (raw == null || !Number.isFinite(Number(raw)) || Number(raw)<0) throw new Error('Supply unavailable');
-      supply = Number(raw);
-      set('jcsProjectSupply', fmt(supply) + ' JCS');
-    } catch { supply = null; set('jcsProjectSupply', 'Unavailable'); }
-    finally { supplyBusy = false; }
   }
   function chartStatus(message) { set('jcsChartStatus', message); }
   function renderChart() {
     const host = $('jcsComparisonChart');
     if (!host) return;
     host.replaceChildren();
+    const stable = document.querySelector('.chart-series.rlusd');
+    if (stable) stable.hidden = series.length > 0 && !number(series[0].rlusd);
     host.classList.toggle('has-live-data', series.length > 0);
     host.dataset.observations = String(series.length);
     if (series.length < 2) {
       const message = document.createElement('p');
       message.className = 'comparison-empty';
-      message.textContent = series.length ? 'First observation recorded. The comparison appears after the next 60-second update.' : 'Waiting for current JCS, XRP and RLUSD prices. The chart starts with this visit.';
+      message.textContent = series.length ? 'First observation recorded. The comparison appears after the next 60-second update.' : 'Checking the XRP Ledger for a pool price. The chart starts with this visit.';
       host.append(message);
       return;
     }
     const W=500,H=245,L=54,R=13,T=17,B=36, start=series[0], end=series.at(-1);
     const keys = [['jcs','JCS','#dfc180'],['xrp','XRP','#8cbae0'],['rlusd','RLUSD','#86d7c2']];
+    if (!number(start.rlusd)) keys.pop();
     const percentages = series.flatMap(s=>keys.map(([key])=>(s[key]/start[key]-1)*100));
     let min = Math.min(0,...percentages), max = Math.max(0,...percentages);
     const pad = Math.max((max-min)*.15,.02); min-=pad; max+=pad;
     const x = s=>L+(s.at-start.at)/(end.at-start.at)*(W-L-R);
     const y = p=>T+(max-p)/(max-min)*(H-T-B);
-    const svg = svgNode('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Percentage price change since the first observation this visit: JCS, XRP and RLUSD in US dollars.'});
+    const svg = svgNode('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'Percentage price change since the first observation this visit in US dollars: '+keys.map(k=>k[1]).join(', ')});
     for(let i=0;i<4;i++) {
       const p=min+(max-min)*i/3, py=y(p);
       svg.append(svgNode('line',{x1:L,x2:W-R,y1:py,y2:py,stroke:'currentColor',opacity:'.12'}));
@@ -10149,35 +10127,67 @@ try {
     const label=document.createElement('label'); label.htmlFor='comparisonObservation';label.className='comparison-inspector-label';label.textContent='Inspect an observation';
     const slider=document.createElement('input');slider.type='range';slider.id='comparisonObservation';slider.min='0';slider.max=String(series.length-1);slider.value=slider.max;slider.step='1';
     const out=document.createElement('output');out.setAttribute('for',slider.id);out.className='comparison-observation';
-    const inspect=()=>{const s=series[Number(slider.value)];out.textContent=`${stamp(s.at)} · JCS ${fmt(s.jcs)} · XRP ${fmt(s.xrp,6)} · RLUSD ${fmt(s.rlusd,6)}`;slider.setAttribute('aria-valuetext',out.textContent);};
+    const inspect=()=>{const s=series[Number(slider.value)];out.textContent=`${stamp(s.at)} · JCS ${fmt(s.jcs)} · XRP ${fmt(s.xrp,6)}${number(s.rlusd) ? ' · RLUSD '+fmt(s.rlusd,6) : ''}`;slider.setAttribute('aria-valuetext',out.textContent);};
     slider.addEventListener('input',inspect);inspect();host.append(label,slider,out);
+  }
+  function showSupply(value) {
+    supply = Number.isFinite(value) && value >= 0 ? value : null;
+    set('jcsProjectSupply', supply == null ? 'Unavailable' : fmt(supply,16) + ' JCS');
+    if (latest?.usdPrice) set('jcsProjectMarketcap', supply == null ? 'Unavailable' : '$'+fmt(supply*latest.usdPrice,6));
+  }
+  function paused(message) {
+    chartStatus(message);
+    if (series.length < 2) {
+      const text = $('jcsComparisonChart')?.querySelector('.comparison-empty');
+      if (text) text.textContent = series.length ? 'One observation recorded. Waiting for another confirmed price.' : 'Comparison unavailable for this update.';
+    }
+  }
+  function unavailable(status) {
+    latest = null;
+    const ledger = status?.validated ? status.ledgerIndex : null;
+    set('jcsProjectChange', ledger ? 'Ledger '+ledger+' · no pool price' : 'Ledger unavailable');
+    set('jcsProjectPrice','Unavailable');
+    set('jcsProjectMarketcap','Unavailable');
+    showSupply(ledger ? status.supply : null);
+    paused((ledger ? 'No confirmed JCS/XRP pool price.' : 'No recent validated ledger.')+' Retrying in one minute.');
   }
   async function onSnapshot(event) {
     const s=event.detail;
-    if (!s?.validated || !number(s.priceXrpPerJcs) || !Number.isInteger(Number(s.ledgerIndex)) || Number(s.ledgerIndex)<=0) return;
+    if (s?.validated !== true || !number(s.priceXrpPerJcs) || !Number.isSafeInteger(Number(s.ledgerIndex)) || Number(s.ledgerIndex)<=0) return;
     const observedAt=Number(s.observedAt) || Date.parse(s.observedAt);
     if (!Number.isFinite(observedAt) || Date.now()-observedAt>90000 || observedAt>Date.now()+1000) return;
-    latest={...s, observedAt};
-    await Promise.allSettled([prices(),readSupply()]);
-    if (latest.observedAt!==observedAt) return;
-    set('jcsProjectChange', `Ledger ${s.ledgerIndex} · ${stamp(observedAt)}`);
+    const current = latest = {...s, observedAt};
+    set('jcsProjectChange', 'Ledger '+s.ledgerIndex+' · '+stamp(observedAt));
+    set('jcsProjectPrice', fmt(s.priceXrpPerJcs) + ' XRP');
+    set('jcsProjectMarketcap','Checking USD reference…');
+    showSupply(s.supply);
+    chartStatus('Confirmed JCS/XRP pool price · checking USD references…');
+    await prices().catch(()=>{});
+    if (latest!==current) return;
     if (!recentUsd()) {
-      set('jcsProjectPrice', fmt(s.priceXrpPerJcs) + ' XRP');
       set('jcsProjectMarketcap','USD reference unavailable');
-      chartStatus('USD comparison unavailable. The native JCS/XRP price above is still from the ledger.');
+      paused('USD comparison unavailable. The JCS/XRP price above comes from the ledger.');
       return;
     }
-    const jcs=Number(s.priceXrpPerJcs)*usd.xrp;
+    const jcs=current.usdPrice=Number(s.priceXrpPerJcs)*usd.xrp;
     set('jcsProjectPrice','$'+fmt(jcs));
-    set('jcsProjectMarketcap',supply!=null ? '$'+fmt(supply*jcs,6) : 'Unavailable');
-    if (series.length && series.at(-1).provider !== usd.provider) series.length=0;
+    showSupply(supply);
+    if (series.length && (series.at(-1).provider !== usd.provider ||
+        number(series.at(-1).rlusd) !== number(usd.rlusd))) series.length=0;
     const point={at:observedAt,jcs,xrp:usd.xrp,rlusd:usd.rlusd,ledger:s.ledgerIndex,provider:usd.provider};
-    if (!series.length || point.at-series.at(-1).at>=55000) {
+    if (!series.length || (point.ledger !== series.at(-1).ledger && point.at-series.at(-1).at>=45000)) {
       series.push(point); if(series.length>240)series.shift();renderChart();
     }
-    chartStatus(`${series.length} observation${series.length===1?'':'s'} this visit · updated ${stamp(observedAt)} · ${usd.provider} · live window`);
+    chartStatus(series.length+' observation'+(series.length===1?'':'s')+' this visit · '+stamp(observedAt)+' · '+usd.provider+
+      (number(usd.rlusd) ? '' : ' · RLUSD unavailable'));
   }
-  window.addEventListener('jcs:market-snapshot',e=>{onSnapshot(e).catch(()=>chartStatus('Market comparison temporarily unavailable.'));});
+  window.addEventListener('jcs:market-snapshot',e=>{onSnapshot(e).catch(()=>paused('Market comparison temporarily unavailable.'));});
+  window.addEventListener('jcs:market-status',({detail:s})=>{
+    if (!s?.hasPrice) unavailable(s);
+    else if (latest && latest.ledgerHash === s.ledgerHash && latest.ledgerIndex === s.ledgerIndex) showSupply(s.supply);
+  });
+  // A module startup failure must not leave a permanent loading state.
+  setTimeout(()=>{ if (!latest && ['','—'].includes($('jcsProjectPrice')?.textContent?.trim())) unavailable(); }, 20000);
   $('jcsChartReset')?.addEventListener('click',()=>{series.length=0;renderChart();chartStatus('Session chart reset. Waiting for the next market update.');});
   let scene=0;
   document.body.dataset.scene='0';
@@ -10185,13 +10195,15 @@ try {
     if(document.hidden) return;
     if(!matchMedia('(prefers-reduced-motion: reduce)').matches) document.body.dataset.scene=String(scene=(scene+1)%3);
     if(latest && Date.now()-latest.observedAt>90000) {
+      set('jcsProjectPrice','Stale · '+stamp(latest.observedAt));
+      set('jcsProjectMarketcap','Stale');
+      set('jcsProjectSupply','Stale');
       set('jcsProjectChange','Last ledger read '+stamp(latest.observedAt)+' · waiting to reconnect');
-      chartStatus('Updates paused. Last observation '+stamp(latest.observedAt)+'.');
+      paused('Updates paused. Last observation '+stamp(latest.observedAt)+'.');
     }
   },INTERVAL);
   renderChart();
 })();
-
 } catch (error) { reportJcsModuleError("js/jcs-market.js", error); }
 
 try {
@@ -10323,6 +10335,8 @@ try {
 
 
   const fallbackMusic = [
+    { title: 'First Light · JCS', url: './sanctuary/first-light.mp3' },
+    { title: 'Still Waters · JCS', url: './sanctuary/still-waters.mp3' },
     {
       title:'Gregorian Chant Mass · Track 2',
       url:'https://archive.org/download/GregorianChantMass/02Track2_64kb.mp3',
@@ -10342,19 +10356,33 @@ try {
   ];
 
   const psalmRanges = ['1–11', '12–21', '22–31', '32–37', '38–45', '46–55', '56–66', '67–72', '73–78', '79–88', '89–96', '97–105', '106–115', '116–119', '120–138', '139–150'];
-  const fallbackReadings = psalmRanges.map((range, index) => ({
-    title: 'Psalms ' + range + ' · KJV · LibriVox',
-    url: 'https://archive.org/download/psalms_kjv_1202_librivox/psalms_' + String(index + 1).padStart(2, '0') + '_kjv.mp3'
-  }));
+  const fallbackReadings = [
+    { title: 'Psalm 23 · KJV', url: './sanctuary/psalm-23.mp3' },
+    { title: 'Psalm 121 · KJV', url: './sanctuary/psalm-121.mp3' },
+    ...psalmRanges.map((range, index) => ({
+      title: 'Psalms ' + range + ' · KJV · LibriVox',
+      url: 'https://archive.org/download/psalms_kjv_1202_librivox/psalms_' + String(index + 1).padStart(2, '0') + '_kjv.mp3'
+    }))
+  ];
 
 
   const MEDIA_STORAGE = 'jcs.sacredMedia.v3';
+  const DEFAULT_MIX = { music: 0.85, reading: 0.35 };
+  let companionPlaying = false;
   const channels = Object.fromEntries(['music', 'reading'].map(name => [name, {
     name,
+    label: name === 'music' ? 'music' : 'Scripture',
     audio: $(name + 'Audio'),
     start: $(name + 'Start'),
     stop: $(name + 'Stop') || $(name + 'Pause'),
+    next: $(name + 'Next'),
+    pick: $(name + 'Pick'),
+    mute: $(name + 'Mute'),
+    output: $(name + 'Level'),
     volume: $(name + 'Volume'),
+    gain: DEFAULT_MIX[name],
+    restore: DEFAULT_MIX[name],
+    deviceLevel: false,
     now: $(name + 'Now'),
     playlist: name === 'music' ? fallbackMusic : fallbackReadings,
     index: 0,
@@ -10365,7 +10393,9 @@ try {
   }]));
 
   function status(message) {
-    if ($('audioStatus')) $('audioStatus').textContent = message;
+    const deviceNote = Object.values(channels).some(c => c.deviceLevel)
+      ? ' Use your device volume and the individual mute controls.' : '';
+    if ($('audioStatus')) $('audioStatus').textContent = message + deviceNote;
   }
 
   function isQuiet() {
@@ -10379,7 +10409,7 @@ try {
     if (!root) return;
     root.classList.toggle('is-playing', active);
     root.dataset.mediaState = active ? 'playing' : 'paused';
-    if (active && !holyPulseTimer) {
+    if (active && !holyPulseTimer && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
       const tick = () => {
         const symbols = [...root.querySelectorAll('.listening-symbol, .listen-disc')];
         const baseHues = [42, 198, 276];
@@ -10411,6 +10441,7 @@ try {
     Object.values(channels).forEach(channel => {
       if (channel.start) {
         channel.start.textContent = channel.loading ? 'Connecting…' : 'Listen';
+        channel.start.setAttribute('aria-label', (channel.loading ? 'Connecting to ' : 'Listen to ') + channel.label);
         channel.start.disabled = channel.wanted;
       }
       if (channel.stop) channel.stop.disabled = !channel.wanted;
@@ -10420,17 +10451,47 @@ try {
   function saveSettings() {
     try {
       localStorage.setItem(MEDIA_STORAGE, JSON.stringify({
-        musicVolume: Number(channels.music.volume?.value ?? .35),
-        readingVolume: Number(channels.reading.volume?.value ?? .85)
+        mixVersion: 1,
+        musicVolume: channels.music.gain,
+        readingVolume: channels.reading.gain,
+        musicRestore: channels.music.restore,
+        readingRestore: channels.reading.restore
       }));
     } catch {}
   }
 
-  function applyVolume(channel) {
-    if (!channel.audio) return;
-    const raw = Number(channel.volume?.value ?? (channel.name === 'music' ? .35 : .85));
-    channel.audio.volume = clamp(Number.isFinite(raw) ? raw : .5, 0, 1);
-    channel.audio.muted = channel.audio.volume === 0;
+  function volumeValue(value, fallback) {
+    if (typeof value === 'string' && value.trim()) value = Number(value);
+    return Number.isFinite(value) ? clamp(value, 0, 1) : fallback;
+  }
+
+  function applyVolume(channel, value = channel.gain) {
+    const { audio, mute, volume, output, label } = channel;
+    if (!audio) return;
+    const gain = channel.gain = volumeValue(value, DEFAULT_MIX[channel.name]);
+    const muted = gain === 0;
+    if (!muted) channel.restore = gain;
+    // Use the requested value for mute even on devices that lock .volume at 1.
+    if (muted) audio.muted = true;
+    try {
+      audio.volume = gain;
+      channel.deviceLevel = Math.abs(audio.volume - gain) > 0.005;
+    } catch { channel.deviceLevel = true; }
+    if (!muted) audio.muted = false;
+    const percent = Math.round(gain * 100) + '%';
+    const display = muted ? 'Muted' : channel.deviceLevel ? 'Device' : percent;
+    if (volume) {
+      volume.value = String(gain);
+      volume.disabled = channel.deviceLevel && Boolean(mute);
+      volume.setAttribute('aria-valuetext', display);
+    }
+    if (output) output.textContent = display;
+    if (mute) {
+      const action = muted ? 'Unmute' : 'Mute';
+      mute.textContent = action;
+      mute.setAttribute('aria-label', action + ' ' + label);
+      mute.dataset.muted = String(muted);
+    }
   }
 
   function pauseChannel(channel) {
@@ -10441,33 +10502,38 @@ try {
     channel.timeout = null;
     channel.audio?.pause();
     if (channel.now) {
-      channel.now.textContent = channel.audio?.src ? 'Paused · ' + channel.playlist[channel.index].title : 'Ready when you are.';
+      const prefix = channel.audio?.dataset.trackUrl ? 'Paused · ' : 'Selected · ';
+      channel.now.textContent = prefix + channel.playlist[channel.index].title;
       channel.now.className = 'now-playing is-muted';
     }
     updateControls();
   }
 
-  function pauseAll(message = 'Media paused. Choose Play all three whenever you are ready.') {
+  function pauseAll(message = 'Media paused. Choose Play to resume.') {
     Object.values(channels).forEach(pauseChannel);
     window.__jcsPauseFilm?.(message);
     status(message);
   }
 
-  async function listenChannel(channel) {
+  async function listenChannel(channel, keepFilm = false) {
     if (!channel.audio || channel.wanted) return;
     if (isQuiet()) {
       status(document.hidden ? 'Return to this page and choose Listen.' : 'Turn off Quiet mode before starting audio.');
       return;
     }
-    document.dispatchEvent(new CustomEvent('jcs:pause-media'));
+    if (!keepFilm && !companionPlaying) document.dispatchEvent(new CustomEvent('jcs:pause-media'));
     const audio = channel.audio;
     const request = ++channel.request;
     channel.wanted = true;
     channel.loading = true;
     const track = channel.playlist[channel.index];
-    if (audio.dataset.trackUrl !== track.url) {
-      audio.src = track.url;
-      audio.dataset.trackUrl = track.url;
+    // Some mobile browsers ignore media.volume. The quieter masters preserve the
+    // music-first balance there without sending any audio through a third party.
+    const source = channel.deviceLevel && channel.name === 'reading' && channel.index < 2
+      ? track.url.replace('.mp3','-soft.mp3') : track.url;
+    if (audio.dataset.trackUrl !== source) {
+      audio.src = source;
+      audio.dataset.trackUrl = source;
     } else if (audio.error) audio.load();
     applyVolume(channel);
     updateControls();
@@ -10494,7 +10560,7 @@ try {
         channel.now.textContent = track.title;
         channel.now.className = 'now-playing is-live';
       }
-      status('Music and Scripture have separate volume controls below.');
+      status('Adjust music and Scripture independently.');
       updateControls();
     } catch (error) {
       if (request !== channel.request) return;
@@ -10505,22 +10571,49 @@ try {
     }
   }
 
+  function selectTrack(channel, index) {
+    if (!Number.isInteger(index) || index < 0 || index >= channel.playlist.length) return;
+    const resume = channel.wanted && !isQuiet();
+    pauseChannel(channel);
+    channel.index = index;
+    if (channel.pick) channel.pick.value = String(index);
+    delete channel.audio.dataset.trackUrl;
+    if (resume) {
+      // A playlist change should not interrupt the other recording or the film.
+      void listenChannel(channel, true);
+    } else {
+      const title = channel.playlist[channel.index].title;
+      if (channel.now) channel.now.textContent = 'Selected · ' + title;
+      status('Selected ' + title + '. Choose Listen to start.');
+    }
+  }
+
+  function nextTrack(channel) {
+    selectTrack(channel, (channel.index + 1) % channel.playlist.length);
+  }
+
   function startAll() {
     if (isQuiet()) {
       status('Turn off Quiet mode before starting the three media channels.');
       return;
     }
     // Reach every native play() call from the same deliberate user gesture.
-    Object.values(channels).forEach(channel => { void listenChannel(channel); });
-    window.__jcsStartFilm?.({ group: 'all' });
+    document.dispatchEvent(new CustomEvent('jcs:pause-media'));
+    Object.values(channels).forEach(channel => { void listenChannel(channel, true); });
+    window.__jcsStartFilm?.({ group: 'all', muted: true });
   }
 
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(MEDIA_STORAGE) || '{}') || {}; } catch {}
+  // Only the exact original script defaults move to the new balance. Versioned
+  // settings, deliberate mixes and either channel's zero level survive reloads.
+  const oldDefaults = saved.mixVersion == null && saved.musicVolume === .35 && saved.readingVolume === .85;
   Object.values(channels).forEach(channel => {
     if (!channel.audio) return;
-    const savedVolume = Number(saved[channel.name + 'Volume'] ?? (channel.name === 'music' ? .35 : .85));
-    if (channel.volume) channel.volume.value = String(clamp(Number.isFinite(savedVolume) ? savedVolume : .5, 0, 1));
+    if (!oldDefaults) {
+      channel.gain = volumeValue(saved[channel.name + 'Volume'], channel.gain);
+      channel.restore = volumeValue(saved[channel.name + 'Restore'], 0) || channel.restore;
+    }
     channel.audio.autoplay = false;
     channel.audio.preload = 'none';
     // Cross-origin audio playback needs no CORS request; requiring it would
@@ -10528,18 +10621,41 @@ try {
     channel.audio.removeAttribute('crossorigin');
     channel.audio.pause();
     applyVolume(channel);
-    if (channel.now) channel.now.textContent = 'Ready when you are.';
+    if (channel.now) channel.now.textContent = 'Selected · ' + channel.playlist[channel.index].title;
+    if (channel.pick) {
+      channel.pick.replaceChildren(...channel.playlist.map((track, index) => {
+        const option = document.createElement('option');
+        option.value = String(index);
+        option.textContent = track.title;
+        return option;
+      }));
+      channel.pick.value = String(channel.index);
+      channel.pick.addEventListener('change', () => selectTrack(channel, channel.pick.selectedIndex));
+    }
+    channel.stop?.setAttribute('aria-label', 'Pause ' + channel.label);
+    channel.next?.setAttribute('aria-label', channel.name === 'music' ? 'Next music track' : 'Next Scripture reading');
     channel.start?.addEventListener('click', () => { void listenChannel(channel); });
     channel.stop?.addEventListener('click', () => {
       pauseChannel(channel);
       status('Listening paused. Choose Listen to continue where you left off.');
     });
-    channel.volume?.addEventListener('input', () => { applyVolume(channel); saveSettings(); });
+    channel.volume?.addEventListener('input', () => {
+      applyVolume(channel, channel.volume.value);
+      saveSettings();
+    });
+    channel.mute?.addEventListener('click', () => {
+      applyVolume(channel, channel.gain === 0 ? channel.restore : 0);
+      saveSettings();
+    });
+    channel.next?.addEventListener('click', () => nextTrack(channel));
+    channel.audio.addEventListener('play', () => {
+      if (!channel.wanted || isQuiet()) pauseChannel(channel);
+    });
     channel.audio.addEventListener('ended', () => {
       if (!channel.wanted || isQuiet()) return;
-      channel.wanted = false;
-      channel.index = (channel.index + 1) % channel.playlist.length;
-      void listenChannel(channel);
+      // Local listening stays local until the visitor explicitly changes tracks.
+      if (channel.index === 1) selectTrack(channel, 0);
+      else nextTrack(channel);
     });
     channel.audio.addEventListener('error', () => {
       if (!channel.wanted) return;
@@ -10547,6 +10663,13 @@ try {
       if (channel.now) channel.now.textContent = 'This recording could not load. Tap Listen to retry.';
       status('The recording is unavailable right now. Try Listen again or use the other channel.');
     });
+  });
+  if (oldDefaults) saveSettings();
+
+  $('audioResetMix')?.addEventListener('click', () => {
+    Object.values(channels).forEach(channel => applyVolume(channel, DEFAULT_MIX[channel.name]));
+    saveSettings();
+    status('Mix reset to 85% music and 35% Scripture.');
   });
 
   $('audioStartAll')?.addEventListener('click', () => {
@@ -10556,11 +10679,15 @@ try {
   });
   $('audioStopAll')?.addEventListener('click', () => pauseAll());
   document.addEventListener('jcs:film-start', event => {
-    if (event.detail?.group === 'all') return;
+    companionPlaying = event.detail?.group === 'all';
+    if (companionPlaying) return;
     Object.values(channels).forEach(pauseChannel);
     status('Worship audio paused while you watch the film.');
   });
-  document.addEventListener('jcs:film-state', () => updateControls());
+  document.addEventListener('jcs:film-state', event => {
+    if (!event.detail?.filmPlaying) companionPlaying = false;
+    updateControls();
+  });
   window.__jcsStartSacredMedia = startAll;
   window.__jcsSuspendSacredMedia = (reason = 'Media paused') => {
     pauseAll(reason + '. Choose Listen to resume.');
@@ -10573,7 +10700,7 @@ try {
   window.addEventListener('pagehide', () => window.__jcsSuspendSacredMedia('Page closed'));
   // Keep the unified listening control stable while media is playing.
   updateControls();
-  status('Choose Play to start all listening channels together.');
+  status('Play music and Scripture with a silent film, or listen to either part below.');
 
   const blessings = [
     'May every ledger entry remind you that Jesus Christ never changes.',
@@ -10756,7 +10883,7 @@ try {
     film.autoplay = false;
     film.controls = Boolean(filmStart);
     film.playsInline = true;
-    film.preload = 'metadata';
+    film.preload = 'none';
     film.dataset.jcsPlayGroup = options.group === 'all' ? 'all' : 'film';
     const requestSound = options.muted !== true;
     film.muted = !requestSound;
@@ -10821,7 +10948,7 @@ try {
     primaryVideo.autoplay = false;
     primaryVideo.controls = true;
     primaryVideo.playsInline = true;
-    primaryVideo.preload = 'auto';
+    primaryVideo.preload = 'none';
     primaryVideo.addEventListener('play', () => {
       if (document.hidden) {
         pausePrimary('Page hidden. Press Play JESUS here when you return.');
@@ -10869,14 +10996,22 @@ try {
       updatePrimaryState(false);
       setPrimaryStatus('The JESUS stream could not load in this browser. Press play to retry or use the film source link.');
     });
-    void preparePrimarySource();
+    // Leave the 128-minute stream idle until someone enters the Film Room.
+    let prepared = false;
+    const prepare = () => {
+      if (prepared || location.hash !== '#sacred-film' && location.hash !== '#films') return;
+      prepared = true;
+      void preparePrimarySource();
+    };
+    window.addEventListener('hashchange', prepare);
+    prepare();
   }
 
   if (film) {
     film.autoplay = false;
     film.controls = Boolean(filmStart);
     film.playsInline = true;
-    film.preload = 'metadata';
+    film.preload = 'none';
     film.removeAttribute('crossorigin');
     film.pause();
     film.addEventListener('play', () => {
@@ -11158,9 +11293,10 @@ try {
     const hint = practiceResetHint();
     if (!hint) return;
     const lastTouched = Number(practice.lastTouchedAt || practice.startedAt);
-    const remaining = PRACTICE_WINDOW_MS - (Date.now() - lastTouched);
+    const now = Date.now();
+    const remaining = Math.min(PRACTICE_WINDOW_MS - (now - lastTouched), PRACTICE_WINDOW_MS - (now % PRACTICE_WINDOW_MS));
     hint.textContent = remaining > 0
-      ? 'This daily practice resets in ' + formatPracticeRemaining(remaining) + '.'
+      ? 'Resets at midnight UTC, in about ' + formatPracticeRemaining(remaining) + '.'
       : 'Daily practice is ready to reset.';
   }
 
@@ -13466,60 +13602,6 @@ try {
     return NaN;
   }
 
-  async function getTopOfBook(ledgerIndex) {
-    const [askRes, bidRes] = await Promise.all([
-      xrplRequest({
-        method: 'book_offers',
-        params: [{
-          taker_gets: { currency: CURRENCY_HEX, issuer: ISSUER },
-          taker_pays: { currency: 'XRP' },
-          limit: 5,
-          ledger_index: ledgerIndex
-        }]
-      }),
-      xrplRequest({
-        method: 'book_offers',
-        params: [{
-          taker_gets: { currency: 'XRP' },
-          taker_pays: { currency: CURRENCY_HEX, issuer: ISSUER },
-          limit: 5,
-          ledger_index: ledgerIndex
-        }]
-      })
-    ]);
-
-    const askResult = askRes?.result;
-    const bidResult = bidRes?.result;
-    if (Number(askResult?.ledger_index) !== ledgerIndex ||
-        Number(bidResult?.ledger_index) !== ledgerIndex ||
-        !Array.isArray(askResult.offers) || !Array.isArray(bidResult.offers)) {
-      throw new Error('The JCS order book did not return the selected validated ledger.');
-    }
-    const ask = askResult.offers[0];
-    const bid = bidResult.offers[0];
-
-    const askGets = ask ? amountToNumber(ask.TakerGets) : NaN;
-    const askPays = ask ? amountToNumber(ask.TakerPays) : NaN;
-    const bidGets = bid ? amountToNumber(bid.TakerGets) : NaN;
-    const bidPays = bid ? amountToNumber(bid.TakerPays) : NaN;
-
-    const bestAsk =
-      Number.isFinite(askGets) &&
-      Number.isFinite(askPays) &&
-      askGets > 0
-        ? askPays / askGets
-        : null;
-
-    const bestBid =
-      Number.isFinite(bidGets) &&
-      Number.isFinite(bidPays) &&
-      bidPays > 0
-        ? bidGets / bidPays
-        : null;
-
-    return { bestAsk, bestBid };
-  }
-
   let ammSnapshotCache = null;
   let ammSnapshotPromise = null;
   const AMM_SNAPSHOT_CACHE_MS = 5000;
@@ -14425,93 +14507,155 @@ try {
     };
   }
 
-  async function refreshLedger() {
-    try {
-      const s = await getLedgerSummary();
-      if (ledgerOut) ledgerOut.textContent = JSON.stringify(s, null, 2);
-    } catch (e) {
-      if (ledgerOut) ledgerOut.textContent = 'Ledger error: ' + (e.message || e);
+  // Public display data only. Never reuse this read path for quotes, wallets or signing.
+  const publicWs = ['wss://xrplcluster.com', 'wss://s1.ripple.com', 'wss://s2.ripple.com'];
+  const publicRpc = 'https://xrplcluster.com/';
+  const publicEndpoints = [...new Set([XRPL_WSS, ...(Array.isArray(cfg.xrplFallbackServers)
+    ? cfg.xrplFallbackServers : [])].filter(url => publicWs.includes(url))), publicRpc];
+  let lastWorkingEndpoint = null;
+  let lastPublicLedger = null;
+
+  function recentPublicLedger(result) {
+    const ledger = result?.ledger;
+    const index = Number(result?.ledger_index ?? ledger?.ledger_index);
+    const hash = result?.ledger_hash || ledger?.ledger_hash || ledger?.hash;
+    const when = ledger?.close_time != null
+      ? (Number(ledger.close_time) + 946684800) * 1000
+      : Date.parse(ledger?.close_time_iso || ledger?.close_time_human);
+    if (result?.validated !== true || !Number.isSafeInteger(index) || index < 1 ||
+        ledger?.closed === false || !/^[A-F0-9]{64}$/i.test(hash || '') ||
+        (ledger?.ledger_index != null && Number(ledger.ledger_index) !== index) ||
+        [ledger?.ledger_hash, ledger?.hash].some(h => h != null && h !== hash) ||
+        !Number.isFinite(when) || when < Date.now() - 90000 || when > Date.now() + 15000 ||
+        (lastPublicLedger && (index < lastPublicLedger.index ||
+          (index === lastPublicLedger.index && hash !== lastPublicLedger.hash)))) {
+      throw new Error('Stale or unconfirmed ledger.');
     }
+    return { index, hash, close: new Date(when).toISOString(), validated: true };
   }
 
-  async function getOrderBookHtml() {
-    const [askResult, bidResult] = await Promise.all([
-      xrplRequest({
-        method: 'book_offers',
-        params: [{
-          taker_gets: { currency: CURRENCY_HEX, issuer: ISSUER },
-          taker_pays: { currency: 'XRP' },
-          limit: 5,
-          ledger_index: 'validated'
-        }]
-      }),
-      xrplRequest({
-        method: 'book_offers',
-        params: [{
-          taker_gets: { currency: 'XRP' },
-          taker_pays: { currency: CURRENCY_HEX, issuer: ISSUER },
-          limit: 5,
-          ledger_index: 'validated'
-        }]
-      })
-    ]);
-
-    const asks = (askResult.result.offers || []);
-    const bids = (bidResult.result.offers || []);
+  function publicBook(offers, bid) {
+    if (!Array.isArray(offers)) throw new Error('Missing book.');
     const rows = [];
-
-    const render = (offer, side) => {
-      const gets = amountToNumber(offer.TakerGets);
-      const pays = amountToNumber(offer.TakerPays);
-      const isBid = side === 'Bid';
-
-      const price =
-        Number.isFinite(gets) &&
-        Number.isFinite(pays) &&
-        gets > 0 &&
-        pays > 0
-          ? (isBid ? gets / pays : pays / gets)
-          : NaN;
-
-      const amount =
-        isBid
-          ? pays
-          : gets;
-
-      return (
-        '<tr>' +
-          '<td>' + side + '</td>' +
-          '<td>' + (Number.isFinite(price) ? price.toFixed(9) : '—') + '</td>' +
-          '<td>' + (Number.isFinite(amount) ? amount.toFixed(6) : '—') + '</td>' +
-        '</tr>'
-      );
-    };
-
-    if (!asks.length && !bids.length) {
-      return '<div class="hint">No JCS/XRP order-book data is available.</div>';
+    for (const offer of offers.slice(0, 5)) {
+      const gets = offer?.taker_gets_funded ?? offer?.TakerGets;
+      const pays = offer?.taker_pays_funded ?? offer?.TakerPays;
+      const token = bid ? pays : gets, drops = bid ? gets : pays;
+      if (token?.currency !== CURRENCY_HEX || token.issuer !== ISSUER ||
+          typeof drops !== 'string' || !/^\d+$/.test(drops)) throw new Error('Wrong book asset.');
+      const amount = amountToNumber(token), price = amountToNumber(drops) / amount;
+      if (Number.isFinite(amount) && amount > 0 && Number.isFinite(price) && price > 0) {
+        rows.push({ side: bid ? 'Bid' : 'Ask', amount, price });
+      }
     }
-
-    asks.forEach((offer) => rows.push(render(offer, 'Ask')));
-    bids.forEach((offer) => rows.push(render(offer, 'Bid')));
-
-    return (
-      '<div style="overflow:auto">' +
-        '<table>' +
-          '<caption class="sr-only">Visible JCS and XRP order-book levels</caption>' +
-          '<thead><tr><th scope="col">Side</th><th scope="col">Price (XRP/JCS)</th><th scope="col">JCS amount</th></tr></thead>' +
-          '<tbody>' + rows.join('') + '</tbody>' +
-        '</table>' +
-      '</div>'
-    );
+    return rows;
   }
 
-  async function refreshBook() {
-    try {
-      const html = await getOrderBookHtml();
-      if (bookOut) bookOut.innerHTML = html;
-    } catch (e) {
-      if (bookOut) bookOut.textContent = 'Book error: ' + (e.message || e);
+  function publicPool(amm) {
+    const [token, drops] = typeof amm?.amount === 'string'
+      ? [amm.amount2, amm.amount] : [amm?.amount, amm?.amount2];
+    if (token?.currency !== CURRENCY_HEX || token.issuer !== ISSUER ||
+        typeof drops !== 'string' || !/^\d+$/.test(drops) ||
+        (amm.lp_token && (amm.lp_token.issuer !== amm.account || !/^03[A-F0-9]{38}$/i.test(amm.lp_token.currency)))) {
+      throw new Error('Wrong AMM asset.');
     }
+    const reserves = readJcsAmmReserves(amm);
+    const price = reserves && reserves.reserveXrp / reserves.reserveJcs;
+    if (!Number.isFinite(price) || price <= 0) throw new Error('Missing reserves.');
+    return reserves;
+  }
+
+  function publicSupply(result) {
+    const raw = result.obligations?.[CURRENCY_HEX];
+    if ((result.account != null && result.account !== ISSUER) ||
+        !['number', 'string'].includes(typeof raw) || !String(raw).trim() ||
+        !Number.isFinite(Number(raw)) || Number(raw) < 0) throw new Error('Supply unavailable.');
+    return Number(raw);
+  }
+
+  // Some rippled servers omit the validated flag for these two methods.
+  // Only accept that form when both fields match an already validated header.
+  function matchesPublicLedger(method, result, ledger) {
+    if (!result || result.ledger_current_index != null) return false;
+    if (ledger && (Number(result.ledger_index) !== ledger.index ||
+        (result.ledger_hash != null && result.ledger_hash !== ledger.hash))) return false;
+    if (result.validated === true) return true;
+    return Boolean(ledger?.validated === true && result.validated === undefined &&
+      (method === 'book_offers' || method === 'gateway_balances') &&
+      typeof result.ledger_hash === 'string' && result.ledger_hash === ledger.hash);
+  }
+
+  // A single fresh ledger anchors all four reads. Retry only missing pieces,
+  // pinned to that same ledger, without ever sending user data to a fallback.
+  async function readPublicEndpoint(url, snapshot) {
+    const controller = new AbortController();
+    const deadline = Date.now() + 4200;
+    const client = url === publicRpc ? null : new window.xrpl.Client(url, { connectionTimeout: 2500 });
+    const bounded = work => withTimeout(work, Math.max(1, deadline - Date.now()), 'Public data timed out.');
+    async function read(method, params) {
+      if (!['ledger','amm_info','gateway_balances','book_offers'].includes(method)) throw new Error('Unsupported read.');
+      const query = async () => {
+        if (client) return client.request({ command: method, ...params });
+        const response = await fetch(publicRpc, {
+          method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', redirect: 'error',
+          signal: controller.signal, headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ method, params: [params] })
+        });
+        if (!response.ok) throw new Error('RPC unavailable.');
+        return response.json();
+      };
+      const packet = await bounded(query());
+      const result = packet?.result;
+      if (!result || packet.error || packet.status === 'error' || result.error || result.status === 'error' ||
+          !matchesPublicLedger(method, result, snapshot.ledger)) {
+        throw new Error('The response does not match the validated ledger.');
+      }
+      return result;
+    }
+    try {
+      if (client) await bounded(client.connect());
+      if (!snapshot.ledger) {
+        const header = recentPublicLedger(await read('ledger', { ledger_index: 'validated' }));
+        snapshot.ledger = { ...header, server: url };
+        lastPublicLedger = header;
+      }
+      const ledger_index = snapshot.ledger.index;
+      const token = { currency: CURRENCY_HEX, issuer: ISSUER }, xrp = { currency: 'XRP' };
+      async function fill(key, method, params, parse) {
+        if (snapshot[key] != null) return;
+        const result = await read(method, { ...params, ledger_index });
+        snapshot[key] = parse(result);
+        snapshot.sources[key] = url;
+      }
+      await Promise.allSettled([
+        fill('pool', 'amm_info', { asset: xrp, asset2: token }, result => publicPool(result.amm)),
+        fill('asks', 'book_offers', { taker_gets: token, taker_pays: xrp, limit: 5 }, r => publicBook(r.offers, false)),
+        fill('bids', 'book_offers', { taker_gets: xrp, taker_pays: token, limit: 5 }, r => publicBook(r.offers, true)),
+        fill('supply', 'gateway_balances', { account: ISSUER, strict: true }, publicSupply)
+      ]);
+    } finally {
+      controller.abort();
+      if (client) { try { client.disconnect().catch(() => {}); } catch {} }
+    }
+  }
+
+  function renderPublicBook(asks, bids) {
+    const bestAsk = asks?.[0]?.price, bestBid = bids?.[0]?.price;
+    const spot = bestAsk && bestBid ? (bestAsk + bestBid) / 2 : bestAsk || bestBid;
+    const spread = bestAsk && bestBid && bestBid <= bestAsk ? (bestAsk - bestBid) / spot * 100 : null;
+    const label = bestAsk && bestBid ? 'Book midpoint' : bestAsk ? 'Best funded ask' : 'Best funded bid';
+    const empty = asks && bids ? 'No funded offers' : 'Order book unavailable';
+    if (spotEl) spotEl.textContent = spot ? label + ': ' + formatJcsPrice(spot) + ' XRP / JCS' : empty;
+    if (spreadEl) spreadEl.textContent = 'Book midpoint spread: ' + (spread == null ? '—' : spread.toFixed(1) + '%');
+    if (!bookOut) return;
+    const rows = [...(asks || []), ...(bids || [])].map(row =>
+      '<tr><td>' + row.side + '</td><td>' + formatJcsPrice(row.price) + '</td><td>' + row.amount.toFixed(6) + '</td></tr>');
+    if (!rows.length) { bookOut.textContent = empty; return; }
+    bookOut.innerHTML = '<div style="overflow:auto"><table>' +
+      '<caption class="sr-only">Visible JCS and XRP order-book levels</caption>' +
+      '<thead><tr><th scope="col">Side</th><th scope="col">Price (XRP/JCS)</th><th scope="col">JCS amount</th></tr></thead>' +
+      '<tbody>' + rows.join('') + '</tbody></table></div>' +
+      (!asks || !bids ? '<p>One side of the order book is unavailable.</p>' : '');
   }
 
   function formatJcsPrice(value) {
@@ -14520,46 +14664,67 @@ try {
       : '—';
   }
 
-  async function refreshSummary() {
-    try {
-      const ledInfo = await getLedgerSummary();
-      const ledgerIndex = Number(ledInfo.index);
-      if (!ledInfo.validated || !Number.isSafeInteger(ledgerIndex) || ledgerIndex < 1) {
-        throw new Error('A validated ledger is unavailable.');
-      }
-      const [ob, ammWrap] = await Promise.allSettled([
-        getTopOfBook(ledgerIndex),
-        xrplRequest({ method: 'amm_info', params: [{
-          asset: { currency: 'XRP' },
-          asset2: { currency: CURRENCY_HEX, issuer: ISSUER },
-          ledger_index: ledgerIndex
-        }] })
-      ]);
-      const bestAsk = ob.status === 'fulfilled' ? ob.value.bestAsk : null;
-      const bestBid = ob.status === 'fulfilled' ? ob.value.bestBid : null;
-      const spot = bestAsk && bestBid ? (bestAsk + bestBid) / 2 : bestAsk || bestBid || null;
-      const ammResult = ammWrap.status === 'fulfilled' ? ammWrap.value.result : null;
-      const reserves = ammResult?.validated === true && Number(ammResult.ledger_index) === Number(ledInfo.index)
-        ? readJcsAmmReserves(ammResult.amm) : null;
-      const ammPx = reserves ? reserves.reserveXrp / reserves.reserveJcs : null;
-      const spread = bestAsk && bestBid && bestBid <= bestAsk
-        ? ((bestAsk - bestBid) / ((bestAsk + bestBid) / 2)) * 100 : null;
-      const bookLabel = bestAsk && bestBid ? 'Book midpoint' : bestAsk ? 'Best funded ask' : bestBid ? 'Best funded bid' : 'Order book unavailable';
-      if (spotEl) spotEl.textContent = spot ? bookLabel + ': ' + formatJcsPrice(spot) + ' XRP / JCS' : 'Order book unavailable';
-      if (ammEl) ammEl.textContent = ammPx ? formatJcsPrice(ammPx) + ' XRP / JCS' : 'Pool price unavailable';
-      if (spreadEl) spreadEl.textContent = 'Book midpoint spread: ' + (spread != null ? spread.toFixed(1) + '%' : '—');
-      if (ledMiniEl) ledMiniEl.textContent = 'Verified ledger #' + ledInfo.index;
-      if (reserves) window.dispatchEvent(new CustomEvent('jcs:market-snapshot', { detail: {
-        ledgerIndex: Number(ledInfo.index), ledgerHash: ledInfo.hash, validated: true,
-        observedAt: Date.now(), priceXrpPerJcs: ammPx,
-        reserveXrp: reserves.reserveXrp, reserveJcs: reserves.reserveJcs, source: 'XRPL AMM'
-      } }));
-    } catch {
-      if (spotEl) spotEl.textContent = 'Order book unavailable';
-      if (ammEl) ammEl.textContent = 'Live pool data unavailable';
-      if (spreadEl) spreadEl.textContent = 'Book midpoint spread: —';
-      if (ledMiniEl) ledMiniEl.textContent = 'Ledger check unavailable';
+  let pendingPublicRead = null;
+  const marketRetry = $('jcsMarketRetry');
+  function refreshSummary() {
+    if (pendingPublicRead) return pendingPublicRead;
+    if (marketRetry) {
+      marketRetry.disabled = true;
+      marketRetry.textContent = 'Checking ledger…';
     }
+    const status = $('jcsChartStatus');
+    if (status) status.textContent = 'Checking validated XRP Ledger data…';
+    pendingPublicRead = refreshPublicSnapshot().catch(() => {
+      window.dispatchEvent(new CustomEvent('jcs:market-status', { detail: { validated: false } }));
+    }).finally(() => {
+      pendingPublicRead = null;
+      if (marketRetry) {
+        marketRetry.disabled = false;
+        marketRetry.textContent = 'Refresh ledger';
+      }
+    });
+    return pendingPublicRead;
+  }
+  marketRetry?.addEventListener('click', refreshSummary);
+
+  async function refreshPublicSnapshot() {
+    const snapshot = { sources: {} };
+    const endpoints = [...new Set([lastWorkingEndpoint, ...publicEndpoints].filter(Boolean))];
+    let sentPrice = false;
+    for (const url of endpoints) {
+      try {
+        await readPublicEndpoint(url, snapshot);
+      } catch { continue; }
+      const { ledger, asks, bids, pool, supply, sources } = snapshot;
+      if (!ledger) continue;
+      if (ledgerOut) ledgerOut.textContent = JSON.stringify({ ...ledger, sources }, null, 2);
+      if (ledMiniEl) ledMiniEl.textContent = 'Verified ledger #' + ledger.index;
+      renderPublicBook(asks, bids);
+      if (pool && !sentPrice) {
+        lastWorkingEndpoint = sources.pool;
+        const price = pool.reserveXrp / pool.reserveJcs;
+        if (ammEl) ammEl.textContent = formatJcsPrice(price) + ' XRP / JCS';
+        sentPrice = true;
+        window.dispatchEvent(new CustomEvent('jcs:market-snapshot', { detail: {
+          ledgerIndex: ledger.index, ledgerHash: ledger.hash, validated: true,
+          observedAt: Date.now(), priceXrpPerJcs: price, supply,
+          reserveXrp: pool.reserveXrp, reserveJcs: pool.reserveJcs, source: 'XRPL AMM'
+        } }));
+      }
+      if (asks && bids && pool && supply != null) break;
+    }
+    const { ledger, supply } = snapshot;
+    if (!ledger) {
+      lastWorkingEndpoint = null;
+      if (ledgerOut) ledgerOut.textContent = 'No recent validated Mainnet ledger was available. Retrying in one minute.';
+      if (ledMiniEl) ledMiniEl.textContent = 'Ledger unavailable';
+      renderPublicBook();
+    }
+    if (!sentPrice && ammEl) ammEl.textContent = 'Pool price unavailable';
+    window.dispatchEvent(new CustomEvent('jcs:market-status', { detail: {
+      ledgerIndex: ledger?.index, ledgerHash: ledger?.hash, validated: !!ledger,
+      hasPrice: sentPrice, supply, observedAt: Date.now()
+    } }));
   }
 
   const healthProgress = $('healthProgress');
@@ -15570,8 +15735,6 @@ try {
     refreshing = true;
     try {
       await Promise.allSettled([
-        refreshLedger(),
-        refreshBook(),
         refreshSummary(),
         currentAccount ? fetchBalances() : Promise.resolve(),
         currentAccount ? fetchOffers(currentAccount) : Promise.resolve()

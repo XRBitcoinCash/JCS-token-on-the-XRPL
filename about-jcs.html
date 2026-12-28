@@ -19,8 +19,8 @@
   <link href="https://jesuschristsavestoken.com/about-jcs.html" hreflang="en-US" rel="alternate"/>
   <link href="https://jesuschristsavestoken.com/about-jcs.html" hreflang="x-default" rel="alternate"/>
   <link href="./css/style.css" rel="stylesheet"/>
-  <link href="./jcs-logo.png" rel="icon" type="image/png"/>
-  <link href="./jcs-logo.png" rel="apple-touch-icon"/>
+  
+  
   <link href="https://github.com/XRBitcoinCash/JCS-token-on-the-XRPL/blob/main/LICENSE" rel="license"/>
   <link href="./ai.json" rel="alternate" title="JCS AI manifest" type="application/json"/>
   <link href="./.well-known/did.json" rel="alternate" title="JCS Web DID document" type="application/json"/>
@@ -32,14 +32,14 @@
   <meta content="JCS Vision, Project Charter & Fellowship Roadmap" property="og:title"/>
   <meta content="A Christ-centered, non-custodial XRPL project combining prayer, testimony, Scripture, public evidence, privacy-conscious communication, account readiness and a long-term fellowship roadmap." property="og:description"/>
   <meta content="https://jesuschristsavestoken.com/about-jcs.html" property="og:url"/>
-  <meta content="https://jesuschristsavestoken.com/jcs-logo.png" property="og:image"/>
+  <meta content="https://jesuschristsavestoken.com/jcs-logo-512.png" property="og:image"/>
   <meta content="Jesus Christ Saves Token project emblem" property="og:image:alt"/>
   <meta content="en_US" property="og:locale"/>
   <meta content="summary_large_image" name="twitter:card"/>
   <meta content="@JesusCS_token" name="twitter:site"/>
   <meta content="JCS Vision, Project Charter & Fellowship Roadmap" name="twitter:title"/>
   <meta content="The current JCS application, safety architecture, public XRPL transparency, privacy boundaries, licensing posture and long-term Christian fellowship roadmap." name="twitter:description"/>
-  <meta content="https://jesuschristsavestoken.com/jcs-logo.png" name="twitter:image"/>
+  <meta content="https://jesuschristsavestoken.com/jcs-logo-512.png" name="twitter:image"/>
   <meta content="Jesus Christ Saves Token project emblem" name="twitter:image:alt"/>
   <meta content="
     default-src 'self';
@@ -146,7 +146,7 @@
       "url": "https://jesuschristsavestoken.com/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://jesuschristsavestoken.com/jcs-logo.png"
+        "url": "https://jesuschristsavestoken.com/jcs-logo-512.png"
       },
       "sameAs": [
         "https://x.com/JesusCS_token",
@@ -1573,16 +1573,29 @@ body.about-sanctuary-mode #live-metrics,body.about-sanctuary-mode #source-author
 }
   </script>
    <link rel="stylesheet" href="/css/jcs-exchange-ui.css?v=20260922-1">
+<link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 256x256">
+<link rel="icon" href="/jcs-logo-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/jcs-logo-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/jcs-logo-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/jcs-logo-180.png" sizes="180x180">
+<link rel="stylesheet" href="./sanctuary/shell.css"><link rel="stylesheet" href="./sanctuary/pages.css">
+<script defer src="./sanctuary/shell.js"></script>
 </head>
- <body class="jcs-exchange-shell" id="top">
+ <body data-sanctuary="about-jcs" class="jcs-exchange-shell" id="top">
   <a class="skip-link" href="#main-content">
    Skip to the JCS vision
   </a>
-  <header class="site-header jcs-home-header jcs-index-header" role="banner">
+  <div class="sj-bar" hidden>
+<a class="sj-brand" href="./#jcs-home" aria-label="Jesus Christ Saves Token home"><img width="48" height="48" src="./jcs-logo-180.png" alt=""><span>Jesus Christ Saves<small>JCS &nbsp; / &nbsp; XRPL</small></span></a>
+<nav aria-label="Quick links">
+<a href="./#jcs-home">Home</a><a href="./#audio">Music</a><a href="./#fellowship">Garden</a><a href="./#scripture">Scripture</a><a href="./#sacred-film">Films</a><a href="./prayer.map.html">Prayer Map</a><a href="./#trade">Exchange</a>
+</nav>
+<button type="button" id="sj-menu" aria-expanded="false" aria-controls="sj-tools"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5h18M1 10h18M1 15h18"/></svg>Menu</button></div>
+<header id="sj-tools" class="site-header jcs-home-header jcs-index-header" role="banner">
    <div class="jcs-index-header-shell">
     <div class="index-header-top">
      <a aria-label="Jesus Christ Saves Token home" class="index-brand" href="./">
-      <img alt="" height="40" src="./jcs-logo.png" width="40"/>
+      <img alt="" height="40" src="./jcs-logo-180.png" width="40"/>
       <span class="brand-copy">
        <span class="brand-title">
         Jesus Christ Saves Token
@@ -1753,7 +1766,7 @@ body.about-sanctuary-mode #live-metrics,body.about-sanctuary-mode #source-author
      </p>
     </div>
     <aside aria-label="Canonical JCS identity" class="identity-panel">
-     <img alt="Jesus Christ Saves Token emblem" height="96" src="./jcs-logo.png" width="96"/>
+     <img alt="Jesus Christ Saves Token emblem" height="96" src="./jcs-logo-180.png" width="96"/>
      <div class="identity-row">
       <span>
        Issuer

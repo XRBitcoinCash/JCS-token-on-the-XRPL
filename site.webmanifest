@@ -1,0 +1,21 @@
+{
+  "name": "Jesus Christ Saves Token",
+  "short_name": "JCS",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#081718",
+  "theme_color": "#081718",
+  "icons": [
+    {
+      "src": "/jcs-logo-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/jcs-logo-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

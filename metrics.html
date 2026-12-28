@@ -16,8 +16,8 @@
 <title>JCS Observatory | Prayer, Map &amp; XRP Ledger Metrics</title>
 <meta name="description" content="Live, read-only JCS network observatory combining validated XRP Ledger telemetry, JCS communication and prayer-network metrics, trust-line and liquidity conditions, optional privacy-limited wallet context, and clearly separated external market references."/>
 <link rel="canonical" href="https://jesuschristsavestoken.com/metrics.html"/>
-<link rel="icon" href="./jcs-logo.png" type="image/png"/>
-<link rel="apple-touch-icon" href="./jcs-logo.png"/>
+
+
 <link rel="alternate" type="application/json" href="./ai.json" title="AI Manifest"/>
 <link rel="alternate" type="application/json" href="./data/jcs-metrics-project.json" title="JCS Project Coverage"/>
 <link rel="security" href="./.well-known/security.txt"/>
@@ -26,11 +26,11 @@
 <meta property="og:title" content="JCS Observatory"/>
 <meta property="og:description" content="Validated-ledger JCS communications, token, liquidity and network metrics with privacy boundaries and external market context kept separate."/>
 <meta property="og:url" content="https://jesuschristsavestoken.com/metrics.html"/>
-<meta property="og:image" content="https://jesuschristsavestoken.com/jcs-logo.png"/>
+<meta property="og:image" content="https://jesuschristsavestoken.com/jcs-logo-512.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="JCS Observatory"/>
 <meta name="twitter:description" content="Read-only JCS communications, XRPL and market telemetry."/>
-<meta name="twitter:image" content="https://jesuschristsavestoken.com/jcs-logo.png"/>
+<meta name="twitter:image" content="https://jesuschristsavestoken.com/jcs-logo-512.png"/>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' https://xumm.app https://*.xumm.app https://xaman.app https://*.xaman.app; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://xrbitcoincash-github-io.onrender.com https://xumm.app https://*.xumm.app https://oauth2.xumm.app https://xaman.app https://*.xaman.app wss://xumm.app wss://*.xumm.app wss://xaman.app wss://*.xaman.app wss://xrplcluster.com wss://s1.ripple.com wss://s2.ripple.com wss://honeycluster.io; frame-src 'self' https://xumm.app https://*.xumm.app https://oauth2.xumm.app https://xaman.app https://*.xaman.app https://sologenic.org https://*.sologenic.org https://s.tradingview.com https://*.tradingview.com https://www.tradingview-widget.com https://*.tradingview-widget.com; upgrade-insecure-requests"/>
 <script>(function(){document.documentElement.classList.add('js');try{const s=localStorage.getItem('jcs-ledger-theme');document.documentElement.dataset.theme=(s==='light'||s==='dark')?s:'dark'}catch(_e){document.documentElement.dataset.theme='dark'}})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "JCS Observatory", "url": "https://jesuschristsavestoken.com/metrics.html", "applicationCategory": "ReferenceApplication", "operatingSystem": "Any modern browser", "softwareVersion": "4.1.0", "isAccessibleForFree": true, "description": "Public prayer registrations, NFT mint evidence, map coverage and validated XRP Ledger metrics.", "publisher": {"@type": "Organization", "name": "Jesus Christ Saves Token", "url": "https://jesuschristsavestoken.com/"}}</script>
@@ -551,14 +551,27 @@ body.jcs-exchange-shell > header.jcs-index-header [hidden]{display:none!importan
  body.jcs-exchange-shell .header-wallet-btn.connect{border-color:var(--jcs-ex-blue)!important;background:var(--jcs-ex-blue)!important;color:#fff!important}
 }
 </style>
+<link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 64x64 256x256">
+<link rel="icon" href="/jcs-logo-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/jcs-logo-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/jcs-logo-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/jcs-logo-180.png" sizes="180x180">
+<link rel="stylesheet" href="./sanctuary/shell.css"><link rel="stylesheet" href="./sanctuary/pages.css">
+<script defer src="./sanctuary/shell.js"></script>
 </head>
-<body class="jcs-exchange-shell" id="top">
+<body data-sanctuary="metrics" class="jcs-exchange-shell" id="top">
 <a class="skip-link" href="#main-content">Skip to metrics</a>
-<header class="site-header jcs-home-header jcs-index-header" role="banner">
+<div class="sj-bar" hidden>
+<a class="sj-brand" href="./#jcs-home" aria-label="Jesus Christ Saves Token home"><img width="48" height="48" src="./jcs-logo-180.png" alt=""><span>Jesus Christ Saves<small>JCS &nbsp; / &nbsp; XRPL</small></span></a>
+<nav aria-label="Quick links">
+<a href="./#jcs-home">Home</a><a href="./#audio">Music</a><a href="./#fellowship">Garden</a><a href="./#scripture">Scripture</a><a href="./#sacred-film">Films</a><a href="./prayer.map.html">Prayer Map</a><a href="./#trade">Exchange</a>
+</nav>
+<button type="button" id="sj-menu" aria-expanded="false" aria-controls="sj-tools"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 5h18M1 10h18M1 15h18"/></svg>Menu</button></div>
+<header id="sj-tools" class="site-header jcs-home-header jcs-index-header" role="banner">
   <div class="jcs-index-header-shell">
     <div class="index-header-top">
       <a aria-label="Jesus Christ Saves Token home" class="index-brand" href="./">
-        <img alt="" height="40" src="./jcs-logo.png" width="40"/>
+        <img alt="" height="40" src="./jcs-logo-180.png" width="40"/>
         <span class="brand-copy">
           <span class="brand-title">Jesus Christ Saves Token</span>
           <span class="brand-subtitle">JCS · Faith · Fellowship · Native XRPL exchange</span>
@@ -647,9 +660,9 @@ body.jcs-exchange-shell > header.jcs-index-header [hidden]{display:none!importan
 </section>
 <section class="dashboard-section market-section" id="liquidity" aria-labelledby="liquidity-title">
  <div class="section-heading"><div><span class="eyebrow">03 / JCS on the XRP Ledger</span><h2 id="liquidity-title">Participation &amp; public liquidity.</h2><p>Token balances and market conditions at a named validated ledger. All views are read-only.</p></div><span class="freshness" id="marketStatus">Waiting for ledger</span></div>
- <div class="identity-strip"><img src="./jcs-logo.png" alt="" width="36" height="36"/><div><strong>JCS · Official issuer</strong><code id="issuerAddress">rPU6sXCNzsjcTUEmgJQ5SxDUzY2y1RyYKd</code></div><button class="button compact" id="copyIssuer" type="button">Copy issuer</button><a class="button compact" href="https://livenet.xrpl.org/accounts/rPU6sXCNzsjcTUEmgJQ5SxDUzY2y1RyYKd" target="_blank" rel="noopener noreferrer">View on ledger ↗</a></div>
+ <div class="identity-strip"><img src="./jcs-logo-180.png" alt="" width="36" height="36"/><div><strong>JCS · Official issuer</strong><code id="issuerAddress">rPU6sXCNzsjcTUEmgJQ5SxDUzY2y1RyYKd</code></div><button class="button compact" id="copyIssuer" type="button">Copy issuer</button><a class="button compact" href="https://livenet.xrpl.org/accounts/rPU6sXCNzsjcTUEmgJQ5SxDUzY2y1RyYKd" target="_blank" rel="noopener noreferrer">View on ledger ↗</a></div>
  <div class="market-grid"><article class="panel"><div class="panel-heading"><h3>JCS participation</h3><span class="freshness" id="holdersStatus">Reading balances</span></div><div class="stat-line"><span>Trust lines</span><strong id="trustCount">—</strong></div><div class="stat-line"><span>Positive-balance accounts</span><strong id="holderCount">—</strong></div><div class="stat-line"><span>JCS held outside the issuer</span><strong id="obligations">—</strong></div><div class="stat-line"><span>Pool’s share of scanned JCS</span><strong id="poolShare">—</strong></div><div class="stat-line"><span>Top 10 accounts’ share</span><strong id="topTenShare">—</strong></div><p class="quiet-note" id="holdersNote">Pool and service accounts are included. Trust lines with zero balance are not counted as holders.</p><button class="button compact" id="moreHoldersBtn" type="button" disabled>Load more balances</button></article>
- <article class="panel pool-panel"><div class="panel-heading"><h3><img class="token-icon" src="./jcs-logo.png" alt=""/> JCS <span class="muted">/</span> <img class="token-icon" src="./assets/tokens/xrp.svg" alt=""/> XRP pool</h3><span class="source-badge">AMM</span></div><div class="pool-ratio"><span>Reserve ratio</span><strong id="poolPrice">—</strong><small>XRP per JCS · before fees and price impact</small></div><div class="paired-stats"><div><span>JCS reserve</span><strong id="poolJcs">—</strong></div><div><span>XRP reserve</span><strong id="poolXrp">—</strong></div></div><div class="stat-line"><span>Pool trading fee</span><strong id="poolFee">—</strong></div><p class="quiet-note">Pool reserves belong to liquidity providers. They are not your wallet balance or a guaranteed sale price.</p><a class="text-link" href="./#liquidity">Open JCS liquidity tools ↗</a></article>
+ <article class="panel pool-panel"><div class="panel-heading"><h3><img class="token-icon" src="./jcs-logo-180.png" alt=""/> JCS <span class="muted">/</span> <img class="token-icon" src="./assets/tokens/xrp.svg" alt=""/> XRP pool</h3><span class="source-badge">AMM</span></div><div class="pool-ratio"><span>Reserve ratio</span><strong id="poolPrice">—</strong><small>XRP per JCS · before fees and price impact</small></div><div class="paired-stats"><div><span>JCS reserve</span><strong id="poolJcs">—</strong></div><div><span>XRP reserve</span><strong id="poolXrp">—</strong></div></div><div class="stat-line"><span>Pool trading fee</span><strong id="poolFee">—</strong></div><p class="quiet-note">Pool reserves belong to liquidity providers. They are not your wallet balance or a guaranteed sale price.</p><a class="text-link" href="./#liquidity">Open JCS liquidity tools ↗</a></article>
  <article class="panel"><div class="panel-heading"><h3>Order-book snapshot</h3><span class="source-badge">Up to 40 offers / side</span></div><div class="stat-line"><span>Best funded buy price</span><strong id="bestBid">—</strong></div><div class="stat-line"><span>Best funded sell price</span><strong id="bestAsk">—</strong></div><div class="stat-line"><span>Difference (spread)</span><strong id="bookSpread">—</strong></div><div class="depth-rows"><div><span>JCS sought by buyers</span><strong id="bidDepth">—</strong></div><div><span>JCS offered by sellers</span><strong id="askDepth">—</strong></div></div><p class="quiet-note">Funded amounts within the returned sample. Order-book offers and pool reserves are separate sources of liquidity.</p><a class="text-link" href="./#trade">Open the trading workspace ↗</a></article></div>
  <details class="panel issuer-details"><summary>Issuer settings &amp; what they mean</summary><div id="issuerSettings" class="settings-grid"><p class="empty">Waiting for account settings.</p></div><p class="quiet-note">Disabling a master key alone does not prove an issuer is blackholed. Regular keys and signer settings also matter.</p></details>
  <details class="panel wallet-panel" id="personal-footprint"><summary>My JCS footprint <span class="summary-note">Optional Xaman connection · no transactions</span></summary><p>Connect with the header button to view only your JCS balance and recognized NFT categories. This page never creates a transaction request.</p><div id="walletStatus" role="status">Wallet disconnected. Public metrics above work without connecting.</div><div id="walletResults" class="wallet-results" hidden></div><p class="quiet-note">NFT categories are candidates based on public identifiers; a taxon by itself does not prove authenticity. Private Capsule text and keys are never read.</p></details>

@@ -220,9 +220,10 @@
     const hint = practiceResetHint();
     if (!hint) return;
     const lastTouched = Number(practice.lastTouchedAt || practice.startedAt);
-    const remaining = PRACTICE_WINDOW_MS - (Date.now() - lastTouched);
+    const now = Date.now();
+    const remaining = Math.min(PRACTICE_WINDOW_MS - (now - lastTouched), PRACTICE_WINDOW_MS - (now % PRACTICE_WINDOW_MS));
     hint.textContent = remaining > 0
-      ? 'This daily practice resets in ' + formatPracticeRemaining(remaining) + '.'
+      ? 'Resets at midnight UTC, in about ' + formatPracticeRemaining(remaining) + '.'
       : 'Daily practice is ready to reset.';
   }
 

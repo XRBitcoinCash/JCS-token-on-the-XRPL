@@ -156,7 +156,7 @@
     film.autoplay = false;
     film.controls = Boolean(filmStart);
     film.playsInline = true;
-    film.preload = 'metadata';
+    film.preload = 'none';
     film.dataset.jcsPlayGroup = options.group === 'all' ? 'all' : 'film';
     const requestSound = options.muted !== true;
     film.muted = !requestSound;
@@ -221,7 +221,7 @@
     primaryVideo.autoplay = false;
     primaryVideo.controls = true;
     primaryVideo.playsInline = true;
-    primaryVideo.preload = 'auto';
+    primaryVideo.preload = 'none';
     primaryVideo.addEventListener('play', () => {
       if (document.hidden) {
         pausePrimary('Page hidden. Press Play JESUS here when you return.');
@@ -269,14 +269,22 @@
       updatePrimaryState(false);
       setPrimaryStatus('The JESUS stream could not load in this browser. Press play to retry or use the film source link.');
     });
-    void preparePrimarySource();
+    // Leave the 128-minute stream idle until someone enters the Film Room.
+    let prepared = false;
+    const prepare = () => {
+      if (prepared || location.hash !== '#sacred-film' && location.hash !== '#films') return;
+      prepared = true;
+      void preparePrimarySource();
+    };
+    window.addEventListener('hashchange', prepare);
+    prepare();
   }
 
   if (film) {
     film.autoplay = false;
     film.controls = Boolean(filmStart);
     film.playsInline = true;
-    film.preload = 'metadata';
+    film.preload = 'none';
     film.removeAttribute('crossorigin');
     film.pause();
     film.addEventListener('play', () => {

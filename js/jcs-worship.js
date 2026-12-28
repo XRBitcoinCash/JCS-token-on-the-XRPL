@@ -65,6 +65,8 @@
 
 
   const fallbackMusic = [
+    { title: 'First Light · JCS', url: './sanctuary/first-light.mp3' },
+    { title: 'Still Waters · JCS', url: './sanctuary/still-waters.mp3' },
     {
       title:'Gregorian Chant Mass · Track 2',
       url:'https://archive.org/download/GregorianChantMass/02Track2_64kb.mp3',
@@ -84,19 +86,33 @@
   ];
 
   const psalmRanges = ['1–11', '12–21', '22–31', '32–37', '38–45', '46–55', '56–66', '67–72', '73–78', '79–88', '89–96', '97–105', '106–115', '116–119', '120–138', '139–150'];
-  const fallbackReadings = psalmRanges.map((range, index) => ({
-    title: 'Psalms ' + range + ' · KJV · LibriVox',
-    url: 'https://archive.org/download/psalms_kjv_1202_librivox/psalms_' + String(index + 1).padStart(2, '0') + '_kjv.mp3'
-  }));
+  const fallbackReadings = [
+    { title: 'Psalm 23 · KJV', url: './sanctuary/psalm-23.mp3' },
+    { title: 'Psalm 121 · KJV', url: './sanctuary/psalm-121.mp3' },
+    ...psalmRanges.map((range, index) => ({
+      title: 'Psalms ' + range + ' · KJV · LibriVox',
+      url: 'https://archive.org/download/psalms_kjv_1202_librivox/psalms_' + String(index + 1).padStart(2, '0') + '_kjv.mp3'
+    }))
+  ];
 
 
   const MEDIA_STORAGE = 'jcs.sacredMedia.v3';
+  const DEFAULT_MIX = { music: 0.85, reading: 0.35 };
+  let companionPlaying = false;
   const channels = Object.fromEntries(['music', 'reading'].map(name => [name, {
     name,
+    label: name === 'music' ? 'music' : 'Scripture',
     audio: $(name + 'Audio'),
     start: $(name + 'Start'),
     stop: $(name + 'Stop') || $(name + 'Pause'),
+    next: $(name + 'Next'),
+    pick: $(name + 'Pick'),
+    mute: $(name + 'Mute'),
+    output: $(name + 'Level'),
     volume: $(name + 'Volume'),
+    gain: DEFAULT_MIX[name],
+    restore: DEFAULT_MIX[name],
+    deviceLevel: false,
     now: $(name + 'Now'),
     playlist: name === 'music' ? fallbackMusic : fallbackReadings,
     index: 0,
@@ -107,7 +123,9 @@
   }]));
 
   function status(message) {
-    if ($('audioStatus')) $('audioStatus').textContent = message;
+    const deviceNote = Object.values(channels).some(c => c.deviceLevel)
+      ? ' Use your device volume and the individual mute controls.' : '';
+    if ($('audioStatus')) $('audioStatus').textContent = message + deviceNote;
   }
 
   function isQuiet() {
@@ -121,7 +139,7 @@
     if (!root) return;
     root.classList.toggle('is-playing', active);
     root.dataset.mediaState = active ? 'playing' : 'paused';
-    if (active && !holyPulseTimer) {
+    if (active && !holyPulseTimer && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
       const tick = () => {
         const symbols = [...root.querySelectorAll('.listening-symbol, .listen-disc')];
         const baseHues = [42, 198, 276];
@@ -153,6 +171,7 @@
     Object.values(channels).forEach(channel => {
       if (channel.start) {
         channel.start.textContent = channel.loading ? 'Connecting…' : 'Listen';
+        channel.start.setAttribute('aria-label', (channel.loading ? 'Connecting to ' : 'Listen to ') + channel.label);
         channel.start.disabled = channel.wanted;
       }
       if (channel.stop) channel.stop.disabled = !channel.wanted;
@@ -162,17 +181,47 @@
   function saveSettings() {
     try {
       localStorage.setItem(MEDIA_STORAGE, JSON.stringify({
-        musicVolume: Number(channels.music.volume?.value ?? .35),
-        readingVolume: Number(channels.reading.volume?.value ?? .85)
+        mixVersion: 1,
+        musicVolume: channels.music.gain,
+        readingVolume: channels.reading.gain,
+        musicRestore: channels.music.restore,
+        readingRestore: channels.reading.restore
       }));
     } catch {}
   }
 
-  function applyVolume(channel) {
-    if (!channel.audio) return;
-    const raw = Number(channel.volume?.value ?? (channel.name === 'music' ? .35 : .85));
-    channel.audio.volume = clamp(Number.isFinite(raw) ? raw : .5, 0, 1);
-    channel.audio.muted = channel.audio.volume === 0;
+  function volumeValue(value, fallback) {
+    if (typeof value === 'string' && value.trim()) value = Number(value);
+    return Number.isFinite(value) ? clamp(value, 0, 1) : fallback;
+  }
+
+  function applyVolume(channel, value = channel.gain) {
+    const { audio, mute, volume, output, label } = channel;
+    if (!audio) return;
+    const gain = channel.gain = volumeValue(value, DEFAULT_MIX[channel.name]);
+    const muted = gain === 0;
+    if (!muted) channel.restore = gain;
+    // Use the requested value for mute even on devices that lock .volume at 1.
+    if (muted) audio.muted = true;
+    try {
+      audio.volume = gain;
+      channel.deviceLevel = Math.abs(audio.volume - gain) > 0.005;
+    } catch { channel.deviceLevel = true; }
+    if (!muted) audio.muted = false;
+    const percent = Math.round(gain * 100) + '%';
+    const display = muted ? 'Muted' : channel.deviceLevel ? 'Device' : percent;
+    if (volume) {
+      volume.value = String(gain);
+      volume.disabled = channel.deviceLevel && Boolean(mute);
+      volume.setAttribute('aria-valuetext', display);
+    }
+    if (output) output.textContent = display;
+    if (mute) {
+      const action = muted ? 'Unmute' : 'Mute';
+      mute.textContent = action;
+      mute.setAttribute('aria-label', action + ' ' + label);
+      mute.dataset.muted = String(muted);
+    }
   }
 
   function pauseChannel(channel) {
@@ -183,33 +232,38 @@
     channel.timeout = null;
     channel.audio?.pause();
     if (channel.now) {
-      channel.now.textContent = channel.audio?.src ? 'Paused · ' + channel.playlist[channel.index].title : 'Ready when you are.';
+      const prefix = channel.audio?.dataset.trackUrl ? 'Paused · ' : 'Selected · ';
+      channel.now.textContent = prefix + channel.playlist[channel.index].title;
       channel.now.className = 'now-playing is-muted';
     }
     updateControls();
   }
 
-  function pauseAll(message = 'Media paused. Choose Play all three whenever you are ready.') {
+  function pauseAll(message = 'Media paused. Choose Play to resume.') {
     Object.values(channels).forEach(pauseChannel);
     window.__jcsPauseFilm?.(message);
     status(message);
   }
 
-  async function listenChannel(channel) {
+  async function listenChannel(channel, keepFilm = false) {
     if (!channel.audio || channel.wanted) return;
     if (isQuiet()) {
       status(document.hidden ? 'Return to this page and choose Listen.' : 'Turn off Quiet mode before starting audio.');
       return;
     }
-    document.dispatchEvent(new CustomEvent('jcs:pause-media'));
+    if (!keepFilm && !companionPlaying) document.dispatchEvent(new CustomEvent('jcs:pause-media'));
     const audio = channel.audio;
     const request = ++channel.request;
     channel.wanted = true;
     channel.loading = true;
     const track = channel.playlist[channel.index];
-    if (audio.dataset.trackUrl !== track.url) {
-      audio.src = track.url;
-      audio.dataset.trackUrl = track.url;
+    // Some mobile browsers ignore media.volume. The quieter masters preserve the
+    // music-first balance there without sending any audio through a third party.
+    const source = channel.deviceLevel && channel.name === 'reading' && channel.index < 2
+      ? track.url.replace('.mp3','-soft.mp3') : track.url;
+    if (audio.dataset.trackUrl !== source) {
+      audio.src = source;
+      audio.dataset.trackUrl = source;
     } else if (audio.error) audio.load();
     applyVolume(channel);
     updateControls();
@@ -236,7 +290,7 @@
         channel.now.textContent = track.title;
         channel.now.className = 'now-playing is-live';
       }
-      status('Music and Scripture have separate volume controls below.');
+      status('Adjust music and Scripture independently.');
       updateControls();
     } catch (error) {
       if (request !== channel.request) return;
@@ -247,22 +301,49 @@
     }
   }
 
+  function selectTrack(channel, index) {
+    if (!Number.isInteger(index) || index < 0 || index >= channel.playlist.length) return;
+    const resume = channel.wanted && !isQuiet();
+    pauseChannel(channel);
+    channel.index = index;
+    if (channel.pick) channel.pick.value = String(index);
+    delete channel.audio.dataset.trackUrl;
+    if (resume) {
+      // A playlist change should not interrupt the other recording or the film.
+      void listenChannel(channel, true);
+    } else {
+      const title = channel.playlist[channel.index].title;
+      if (channel.now) channel.now.textContent = 'Selected · ' + title;
+      status('Selected ' + title + '. Choose Listen to start.');
+    }
+  }
+
+  function nextTrack(channel) {
+    selectTrack(channel, (channel.index + 1) % channel.playlist.length);
+  }
+
   function startAll() {
     if (isQuiet()) {
       status('Turn off Quiet mode before starting the three media channels.');
       return;
     }
     // Reach every native play() call from the same deliberate user gesture.
-    Object.values(channels).forEach(channel => { void listenChannel(channel); });
-    window.__jcsStartFilm?.({ group: 'all' });
+    document.dispatchEvent(new CustomEvent('jcs:pause-media'));
+    Object.values(channels).forEach(channel => { void listenChannel(channel, true); });
+    window.__jcsStartFilm?.({ group: 'all', muted: true });
   }
 
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(MEDIA_STORAGE) || '{}') || {}; } catch {}
+  // Only the exact original script defaults move to the new balance. Versioned
+  // settings, deliberate mixes and either channel's zero level survive reloads.
+  const oldDefaults = saved.mixVersion == null && saved.musicVolume === .35 && saved.readingVolume === .85;
   Object.values(channels).forEach(channel => {
     if (!channel.audio) return;
-    const savedVolume = Number(saved[channel.name + 'Volume'] ?? (channel.name === 'music' ? .35 : .85));
-    if (channel.volume) channel.volume.value = String(clamp(Number.isFinite(savedVolume) ? savedVolume : .5, 0, 1));
+    if (!oldDefaults) {
+      channel.gain = volumeValue(saved[channel.name + 'Volume'], channel.gain);
+      channel.restore = volumeValue(saved[channel.name + 'Restore'], 0) || channel.restore;
+    }
     channel.audio.autoplay = false;
     channel.audio.preload = 'none';
     // Cross-origin audio playback needs no CORS request; requiring it would
@@ -270,18 +351,41 @@
     channel.audio.removeAttribute('crossorigin');
     channel.audio.pause();
     applyVolume(channel);
-    if (channel.now) channel.now.textContent = 'Ready when you are.';
+    if (channel.now) channel.now.textContent = 'Selected · ' + channel.playlist[channel.index].title;
+    if (channel.pick) {
+      channel.pick.replaceChildren(...channel.playlist.map((track, index) => {
+        const option = document.createElement('option');
+        option.value = String(index);
+        option.textContent = track.title;
+        return option;
+      }));
+      channel.pick.value = String(channel.index);
+      channel.pick.addEventListener('change', () => selectTrack(channel, channel.pick.selectedIndex));
+    }
+    channel.stop?.setAttribute('aria-label', 'Pause ' + channel.label);
+    channel.next?.setAttribute('aria-label', channel.name === 'music' ? 'Next music track' : 'Next Scripture reading');
     channel.start?.addEventListener('click', () => { void listenChannel(channel); });
     channel.stop?.addEventListener('click', () => {
       pauseChannel(channel);
       status('Listening paused. Choose Listen to continue where you left off.');
     });
-    channel.volume?.addEventListener('input', () => { applyVolume(channel); saveSettings(); });
+    channel.volume?.addEventListener('input', () => {
+      applyVolume(channel, channel.volume.value);
+      saveSettings();
+    });
+    channel.mute?.addEventListener('click', () => {
+      applyVolume(channel, channel.gain === 0 ? channel.restore : 0);
+      saveSettings();
+    });
+    channel.next?.addEventListener('click', () => nextTrack(channel));
+    channel.audio.addEventListener('play', () => {
+      if (!channel.wanted || isQuiet()) pauseChannel(channel);
+    });
     channel.audio.addEventListener('ended', () => {
       if (!channel.wanted || isQuiet()) return;
-      channel.wanted = false;
-      channel.index = (channel.index + 1) % channel.playlist.length;
-      void listenChannel(channel);
+      // Local listening stays local until the visitor explicitly changes tracks.
+      if (channel.index === 1) selectTrack(channel, 0);
+      else nextTrack(channel);
     });
     channel.audio.addEventListener('error', () => {
       if (!channel.wanted) return;
@@ -289,6 +393,13 @@
       if (channel.now) channel.now.textContent = 'This recording could not load. Tap Listen to retry.';
       status('The recording is unavailable right now. Try Listen again or use the other channel.');
     });
+  });
+  if (oldDefaults) saveSettings();
+
+  $('audioResetMix')?.addEventListener('click', () => {
+    Object.values(channels).forEach(channel => applyVolume(channel, DEFAULT_MIX[channel.name]));
+    saveSettings();
+    status('Mix reset to 85% music and 35% Scripture.');
   });
 
   $('audioStartAll')?.addEventListener('click', () => {
@@ -298,11 +409,15 @@
   });
   $('audioStopAll')?.addEventListener('click', () => pauseAll());
   document.addEventListener('jcs:film-start', event => {
-    if (event.detail?.group === 'all') return;
+    companionPlaying = event.detail?.group === 'all';
+    if (companionPlaying) return;
     Object.values(channels).forEach(pauseChannel);
     status('Worship audio paused while you watch the film.');
   });
-  document.addEventListener('jcs:film-state', () => updateControls());
+  document.addEventListener('jcs:film-state', event => {
+    if (!event.detail?.filmPlaying) companionPlaying = false;
+    updateControls();
+  });
   window.__jcsStartSacredMedia = startAll;
   window.__jcsSuspendSacredMedia = (reason = 'Media paused') => {
     pauseAll(reason + '. Choose Listen to resume.');
@@ -315,7 +430,7 @@
   window.addEventListener('pagehide', () => window.__jcsSuspendSacredMedia('Page closed'));
   // Keep the unified listening control stable while media is playing.
   updateControls();
-  status('Choose Play to start all listening channels together.');
+  status('Play music and Scripture with a silent film, or listen to either part below.');
 
   const blessings = [
     'May every ledger entry remind you that Jesus Christ never changes.',
